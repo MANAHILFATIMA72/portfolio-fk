@@ -151,11 +151,11 @@ export function HeroSection() {
           </motion.div>
 
           {/* Right Side - Interactive Developer Elements */}
-          <div className="hidden lg:block relative h-full min-h-[600px] flex items-center justify-center">
+          <div className="hidden lg:flex relative h-full min-h-[600px] items-center justify-center">
             {/* Central Container for Code Snippets */}
-            <div className="relative w-full max-w-md">
+            <div className="relative w-full max-w-md px-8">
               {/* Code snippets - grouped vertically in center */}
-              <div className="space-y-3">
+              <div className="space-y-2">
                 {codeSnippets.map((snippet) => (
                   <motion.div
                     key={snippet.id}
@@ -163,51 +163,34 @@ export function HeroSection() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: snippet.delay + 0.3, duration: 0.8 }}
                   >
-                    <motion.div
-                      animate={{ x: [0, 10, 0] }}
-                      transition={{ duration: 4, delay: snippet.delay, repeat: Infinity }}
-                      className="px-5 py-3 rounded-lg bg-gradient-to-r from-blue-500/10 to-cyan-500/10 border border-blue-500/40 backdrop-blur-md hover:border-blue-400/60 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/20"
-                    >
-                      <code className="font-mono text-sm text-blue-300 whitespace-nowrap">{snippet.code}</code>
-                    </motion.div>
+                    <div className="px-4 py-2.5 rounded-lg bg-slate-900/50 border border-blue-500/50 backdrop-blur-sm">
+                      <code className="font-mono text-sm text-cyan-300">{snippet.code}</code>
+                    </div>
                   </motion.div>
                 ))}
               </div>
 
               {/* Glow effect around code */}
-              <motion.div
-                className="absolute -inset-12 rounded-2xl bg-gradient-to-r from-blue-500/10 to-cyan-500/10 blur-3xl -z-10"
-                animate={{ opacity: [0.5, 1, 0.5] }}
-                transition={{ duration: 3, repeat: Infinity }}
-              />
-
-              {/* Central glowing element behind */}
-              <motion.div
-                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-20"
-                animate={{ rotate: 360 }}
-                transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
-              >
-                <div className="w-80 h-80 rounded-full bg-gradient-to-r from-blue-500/15 to-cyan-500/15 blur-3xl" />
-              </motion.div>
+              <div className="absolute -inset-8 rounded-2xl bg-gradient-to-r from-blue-500/20 to-cyan-500/20 blur-2xl -z-10" />
 
               {/* Tech badges around code */}
               <motion.div
-                className="absolute -top-16 left-1/2 -translate-x-1/2"
-                animate={{ y: [0, 15, 0] }}
-                transition={{ duration: 4, repeat: Infinity }}
+                className="absolute -top-12 left-1/2 -translate-x-1/2"
+                animate={{ y: [0, 8, 0] }}
+                transition={{ duration: 3, repeat: Infinity }}
               >
-                <div className="px-6 py-2 rounded-full glass border border-blue-500/30 text-xs font-medium text-blue-300 whitespace-nowrap">
+                <div className="px-5 py-1.5 rounded-full bg-slate-900/60 border border-blue-500/40 text-xs font-medium text-blue-300 whitespace-nowrap backdrop-blur-sm">
                   React • TypeScript • Next.js
                 </div>
               </motion.div>
 
               {/* Secondary tech badge */}
               <motion.div
-                className="absolute -bottom-14 left-1/2 -translate-x-1/2"
-                animate={{ y: [0, -15, 0] }}
-                transition={{ duration: 5, repeat: Infinity, delay: 0.5 }}
+                className="absolute -bottom-10 left-1/2 -translate-x-1/2"
+                animate={{ y: [0, -8, 0] }}
+                transition={{ duration: 3, repeat: Infinity, delay: 0.3 }}
               >
-                <div className="px-6 py-2 rounded-full glass border border-cyan-500/30 text-xs font-medium text-cyan-300 whitespace-nowrap">
+                <div className="px-5 py-1.5 rounded-full bg-slate-900/60 border border-cyan-500/40 text-xs font-medium text-cyan-300 whitespace-nowrap backdrop-blur-sm">
                   AI • Mobile • Full-Stack
                 </div>
               </motion.div>
