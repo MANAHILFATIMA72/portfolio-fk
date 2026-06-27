@@ -77,18 +77,21 @@ export function HeroSection() {
             animate="visible"
           >
             {/* Name */}
-            <motion.div variants={itemVariants} className="space-y-2">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight text-white">
-                Manahil Fatima
+            <motion.div variants={itemVariants} className="space-y-3">
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-tight">
+                <span className="bg-gradient-to-br from-white via-blue-100 to-white bg-clip-text text-transparent">
+                  Manahil Fatima
+                </span>
               </h1>
             </motion.div>
 
             {/* Roles */}
-            <motion.div variants={itemVariants} className="space-y-3">
+            <motion.div variants={itemVariants} className="space-y-2.5 pt-4">
               {roles.map((role, idx) => (
-                <div key={idx} className="text-lg md:text-xl text-gray-300 font-medium">
-                  • {role}
-                </div>
+                <motion.div key={idx} whileHover={{ x: 4 }} className="text-base md:text-lg text-gray-300 font-medium flex items-center gap-3">
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
+                  {role}
+                </motion.div>
               ))}
             </motion.div>
 
@@ -103,20 +106,20 @@ export function HeroSection() {
             {/* Primary Buttons */}
             <motion.div
               variants={itemVariants}
-              className="flex flex-col sm:flex-row gap-4 pt-4"
+              className="flex flex-col sm:flex-row gap-4 pt-8"
             >
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+              <motion.div whileHover={{ y: -3 }} whileTap={{ y: 0 }}>
                 <Link
                   href="#projects"
-                  className="px-8 py-4 rounded-lg bg-white text-black font-semibold hover:bg-gray-100 transition-colors inline-block text-center"
+                  className="px-8 py-4 rounded-lg bg-gradient-to-r from-white to-gray-100 text-black font-semibold shadow-lg hover:shadow-xl transition-all duration-300 inline-block text-center"
                 >
                   View Projects
                 </Link>
               </motion.div>
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+              <motion.div whileHover={{ y: -3 }} whileTap={{ y: 0 }}>
                 <a
                   href="/resume.pdf"
-                  className="px-8 py-4 rounded-lg border border-white/30 text-white font-semibold hover:bg-white/10 hover:border-white/50 transition-colors inline-block text-center"
+                  className="px-8 py-4 rounded-lg glass border border-white/30 text-white font-semibold hover:border-white/50 transition-all duration-300 inline-block text-center"
                 >
                   Download Resume
                 </a>

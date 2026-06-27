@@ -32,12 +32,12 @@ export function Navbar() {
       <motion.nav
         initial={{ y: -100 }}
         animate={{ y: 0 }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.6, ease: [0.23, 1, 0.320, 1] }}
         className={cn(
-          'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
+          'fixed top-0 left-0 right-0 z-50 transition-all duration-500',
           isScrolled
-            ? 'glass border-b border-white/10'
-            : 'bg-transparent'
+            ? 'glass border-b border-white/15'
+            : 'bg-transparent border-b border-transparent'
         )}
       >
         <Container>
@@ -45,25 +45,25 @@ export function Navbar() {
             {/* Logo */}
             <Link href="/">
               <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="text-xl font-bold tracking-tighter"
+                whileHover={{ scale: 1.08, rotate: 5 }}
+                whileTap={{ scale: 0.92 }}
+                className="text-lg font-bold tracking-tighter gradient-text"
               >
-                AC
+                MF
               </motion.div>
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center gap-1">
+            <div className="hidden md:flex items-center gap-2">
               {navItems.map((item) => (
                 <motion.a
                   key={item.label}
                   href={item.href}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
+                  whileHover={{ y: -2 }}
+                  whileTap={{ y: 0 }}
                   className={cn(
-                    'px-4 py-2 rounded-lg text-sm font-medium transition-colors',
-                    'hover:bg-white/10 text-gray-300 hover:text-white'
+                    'px-4 py-2.5 rounded-lg text-sm font-medium transition-all duration-300',
+                    'text-gray-400 hover:text-white hover:bg-white/8'
                   )}
                 >
                   {item.label}
@@ -75,9 +75,9 @@ export function Navbar() {
             <div className="hidden md:flex items-center gap-4">
               <motion.a
                 href="#contact"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-6 py-2.5 rounded-lg bg-white text-black font-medium text-sm hover:bg-gray-100 transition-colors"
+                whileHover={{ y: -2, boxShadow: '0 12px 24px rgba(59, 130, 246, 0.2)' }}
+                whileTap={{ y: 0 }}
+                className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-white to-gray-100 text-black font-semibold text-sm hover:shadow-lg transition-all duration-300"
               >
                 Get in Touch
               </motion.a>

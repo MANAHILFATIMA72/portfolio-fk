@@ -7,21 +7,24 @@ import { motion } from 'framer-motion'
 
 export function JourneySection() {
   return (
-    <section id="journey" className="relative py-24 md:py-40 overflow-hidden">
+    <section id="journey" className="relative py-32 md:py-48 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-4 mb-16">
-            <p className="text-sm font-semibold text-blue-400 uppercase tracking-wider">Journey</p>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Engineering Timeline</h2>
-            <p className="text-lg text-gray-400 mt-4">My path from learning to building real products</p>
+          <div className="space-y-6 mb-24">
+            <div className="flex items-center gap-3">
+              <div className="w-2 h-8 rounded-full bg-gradient-to-b from-cyan-500 to-blue-500" />
+              <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Journey</p>
+            </div>
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Engineering Timeline</h2>
+            <p className="text-lg md:text-xl text-gray-400 mt-6">My path from learning to building real products</p>
           </div>
         </FadeIn>
 
         {/* Timeline */}
-        <div className="relative mt-20">
+        <div className="relative mt-24">
           {/* Vertical Line */}
-          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-blue-500/50 via-blue-500/20 to-transparent transform -translate-x-1/2" />
+          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500/60 via-blue-500/30 to-transparent transform -translate-x-1/2" />
 
           <StaggerContainer staggerDelay={0.15}>
             {journeyMilestones.map((milestone, index) => (
@@ -36,13 +39,14 @@ export function JourneySection() {
                   viewport={{ once: true, margin: '-100px' }}
                 >
                   {/* Timeline Dot */}
-                  <div className="hidden md:block absolute left-1/2 top-8 w-5 h-5 rounded-full bg-blue-500 border-4 border-black transform -translate-x-1/2 ring-2 ring-blue-500/50" />
+                  <div className="hidden md:block absolute left-1/2 top-10 w-6 h-6 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 border-4 border-black transform -translate-x-1/2 ring-4 ring-blue-500/30 shadow-lg shadow-blue-500/40" />
 
                   {/* Card */}
                   <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:mr-auto' : 'md:ml-auto'}`}>
                     <motion.div
-                      whileHover={{ scale: 1.02, y: -4 }}
-                      className="group glass rounded-2xl p-8 border border-white/10 hover:border-blue-500/40 transition-all duration-300"
+                      whileHover={{ scale: 1.04, y: -6, boxShadow: '0 16px 40px rgba(59, 130, 246, 0.2)' }}
+                      transition={{ duration: 0.3 }}
+                      className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow"
                     >
                       <div className="flex items-start gap-4">
                         <div className="text-4xl flex-shrink-0">{milestone.icon}</div>

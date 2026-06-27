@@ -38,10 +38,14 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: '-200px' }}
-      className="relative min-h-screen flex items-center py-24"
+      className="relative min-h-screen flex items-center py-32"
     >
-      {/* Background gradient effect */}
-      <div className="absolute inset-0 opacity-0 hover:opacity-100 transition-opacity duration-700 bg-gradient-to-b from-blue-500/5 via-transparent to-purple-500/5 rounded-3xl pointer-events-none" />
+      {/* Premium background gradient effect */}
+      <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 bg-gradient-to-b from-blue-500/8 via-transparent to-purple-500/8 rounded-3xl pointer-events-none" />
+      
+      {/* Floating glow elements */}
+      <div className="absolute -top-40 -right-40 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl opacity-0 group-hover:opacity-30 transition-opacity duration-700 pointer-events-none" />
+      <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl opacity-0 group-hover:opacity-20 transition-opacity duration-700 pointer-events-none" />
 
       {/* Project Grid */}
       <div className="relative w-full grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
@@ -51,23 +55,34 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           className={`space-y-8 ${!isEven ? 'lg:order-2' : ''}`}
         >
           {/* Project Tag */}
-          <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30 w-fit">
-              <span className="text-xs font-semibold text-blue-400 uppercase tracking-wider">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="space-y-8"
+          >
+            <motion.div
+              whileHover={{ scale: 1.02 }}
+              className="inline-flex items-center gap-3 px-4 py-2.5 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/10 border border-blue-500/40 w-fit backdrop-blur-sm"
+            >
+              <span className="text-xs font-bold text-blue-300 uppercase tracking-wider">
                 {project.category}
               </span>
-              <span className="text-xs text-gray-400">•</span>
-              <span className="text-xs text-gray-400">{project.year}</span>
-            </div>
+              <span className="text-xs text-gray-500">•</span>
+              <span className="text-xs text-gray-400 font-medium">{project.year}</span>
+            </motion.div>
 
             {/* Title & Tagline */}
-            <div className="space-y-3">
-              <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">
-                {project.title}
+            <div className="space-y-4">
+              <h2 className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-tight">
+                <span className="bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent">
+                  {project.title}
+                </span>
               </h2>
-              <p className="text-xl text-gray-400 font-light">{project.tagline}</p>
+              <p className="text-xl md:text-2xl text-gray-400 font-light leading-relaxed">{project.tagline}</p>
             </div>
-          </div>
+          </motion.div>
 
           {/* Overview */}
           <p className="text-lg text-gray-300 leading-relaxed max-w-lg">
@@ -125,15 +140,15 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-wrap gap-3 pt-8">
+          <div className="flex flex-wrap gap-3 pt-10">
             {project.links.live && (
               <motion.a
                 href={project.links.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-6 py-3 rounded-lg bg-blue-500 text-white font-semibold hover:bg-blue-600 transition-colors"
+                whileHover={{ y: -3, boxShadow: '0 12px 24px rgba(59, 130, 246, 0.3)' }}
+                whileTap={{ y: 0 }}
+                className="px-7 py-3.5 rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 text-white font-semibold hover:shadow-lg transition-all duration-300"
               >
                 View Live Demo
               </motion.a>
@@ -143,9 +158,9 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                 href={project.links.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-6 py-3 rounded-lg border border-white/20 text-white font-semibold hover:bg-white/10 transition-colors"
+                whileHover={{ y: -3, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
+                whileTap={{ y: 0 }}
+                className="px-7 py-3.5 rounded-lg glass border border-white/20 text-white font-semibold hover:border-white/40 transition-all duration-300"
               >
                 View GitHub
               </motion.a>
@@ -155,9 +170,9 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                 href={project.links.caseStudy}
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-6 py-3 rounded-lg border border-white/20 text-white font-semibold hover:bg-white/10 transition-colors"
+                whileHover={{ y: -3, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
+                whileTap={{ y: 0 }}
+                className="px-7 py-3.5 rounded-lg glass border border-white/20 text-white font-semibold hover:border-white/40 transition-all duration-300"
               >
                 Read Case Study
               </motion.a>

@@ -7,51 +7,56 @@ import { motion } from 'framer-motion'
 
 export function ContactSection() {
   return (
-    <section id="contact" className="relative py-24 md:py-40 overflow-hidden">
-      {/* Background elements */}
+    <section id="contact" className="relative py-32 md:py-48 overflow-hidden">
+      {/* Premium background elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-3xl" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-b from-blue-600/20 to-transparent rounded-full blur-3xl opacity-40" />
+        <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-gradient-to-tl from-cyan-500/10 to-transparent rounded-full blur-3xl opacity-30" />
       </div>
 
       <Container>
         <FadeIn direction="up">
-          <div className="relative z-10 text-center space-y-12 max-w-3xl mx-auto">
-            <div className="space-y-6">
+          <div className="relative z-10 text-center space-y-16 max-w-4xl mx-auto">
+            <div className="space-y-8">
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.2 }}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/10 border border-blue-500/40 backdrop-blur-sm"
               >
-                <span className="text-xs font-semibold text-blue-400 uppercase tracking-widest">
+                <span className="text-xs font-bold text-blue-300 uppercase tracking-widest">
                   Get in Touch
                 </span>
               </motion.div>
 
-              <h2 className="text-5xl md:text-7xl font-bold tracking-tight leading-tight">
-                Let&apos;s Work Together
+              <h2 className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
+                <span className="bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent">
+                  Let&apos;s Work Together
+                </span>
               </h2>
 
-              <p className="text-xl text-gray-400 leading-relaxed max-w-2xl mx-auto">
+              <p className="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-3xl mx-auto font-light">
                 I&apos;m always interested in hearing about new projects, collaborations, and opportunities. Feel free to reach out!
               </p>
             </div>
 
             {/* Contact Options */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-12">
               {/* Email */}
               <ScaleIn delay={0.1}>
                 <motion.a
                   href={`mailto:${profileData.email}`}
-                  whileHover={{ scale: 1.05, y: -5 }}
+                  whileHover={{ scale: 1.08, y: -8, boxShadow: '0 20px 48px rgba(59, 130, 246, 0.2)' }}
                   whileTap={{ scale: 0.95 }}
-                  className="group glass rounded-2xl p-8 border border-white/10 hover:border-blue-500/40 transition-all duration-300"
+                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
                 >
                   <div className="flex items-center gap-4">
-                    <div className="text-4xl">✉️</div>
+                    <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
+                      ✉️
+                    </motion.div>
                     <div className="text-left">
-                      <p className="text-sm text-gray-400">Send me an email</p>
-                      <p className="text-lg font-semibold text-white group-hover:text-blue-400 transition-colors">
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Send me an email</p>
+                      <p className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
                         {profileData.email}
                       </p>
                     </div>
@@ -62,15 +67,17 @@ export function ContactSection() {
               {/* Calendar */}
               <ScaleIn delay={0.2}>
                 <motion.button
-                  whileHover={{ scale: 1.05, y: -5 }}
+                  whileHover={{ scale: 1.08, y: -8, boxShadow: '0 20px 48px rgba(59, 130, 246, 0.2)' }}
                   whileTap={{ scale: 0.95 }}
-                  className="group glass rounded-2xl p-8 border border-white/10 hover:border-blue-500/40 transition-all duration-300 text-left w-full"
+                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg text-left w-full"
                 >
                   <div className="flex items-center gap-4">
-                    <div className="text-4xl">📅</div>
+                    <motion.div whileHover={{ scale: 1.2, rotate: 5 }} className="text-5xl">
+                      📅
+                    </motion.div>
                     <div className="text-left">
-                      <p className="text-sm text-gray-400">Schedule a call</p>
-                      <p className="text-lg font-semibold text-white group-hover:text-blue-400 transition-colors">
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Schedule a call</p>
+                      <p className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
                         Book a meeting
                       </p>
                     </div>
@@ -83,16 +90,16 @@ export function ContactSection() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
               <motion.a
                 href={`mailto:${profileData.email}`}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-8 py-4 rounded-xl bg-blue-500 text-white font-semibold hover:bg-blue-600 transition-colors inline-block"
+                whileHover={{ y: -3, boxShadow: '0 16px 32px rgba(59, 130, 246, 0.3)' }}
+                whileTap={{ y: 0 }}
+                className="px-8 py-4 rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 text-white font-semibold shadow-lg hover:shadow-xl transition-all duration-300 inline-block"
               >
                 Send Email
               </motion.a>
               <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="px-8 py-4 rounded-xl border border-white/20 text-white font-semibold hover:bg-white/10 transition-colors"
+                whileHover={{ y: -3, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
+                whileTap={{ y: 0 }}
+                className="px-8 py-4 rounded-lg glass border border-white/30 text-white font-semibold hover:border-white/50 transition-all duration-300"
               >
                 Schedule Call
               </motion.button>

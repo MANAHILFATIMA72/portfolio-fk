@@ -14,34 +14,40 @@ export function AchievementsSection() {
   }
 
   return (
-    <section id="achievements" className="relative py-24 md:py-40 overflow-hidden">
+    <section id="achievements" className="relative py-32 md:py-48 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-4 mb-16">
-            <p className="text-sm font-semibold text-blue-400 uppercase tracking-wider">Achievements</p>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Recognition & Awards</h2>
-            <p className="text-lg text-gray-400 mt-4">Accomplishments throughout my journey</p>
+          <div className="space-y-6 mb-24">
+            <div className="flex items-center gap-3">
+              <div className="w-2 h-8 rounded-full bg-gradient-to-b from-cyan-500 to-purple-500" />
+              <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Achievements</p>
+            </div>
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Recognition & Awards</h2>
+            <p className="text-lg md:text-xl text-gray-400 mt-6">Accomplishments throughout my journey</p>
           </div>
         </FadeIn>
 
         {/* Achievements Grid */}
-        <StaggerContainer staggerDelay={0.1} className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <StaggerContainer staggerDelay={0.1} className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-6">
           {achievements.map((achievement) => {
             const colors = categoryColors[achievement.category]
             return (
               <StaggerItem key={achievement.id}>
                 <motion.div
-                  whileHover={{ scale: 1.03, y: -5 }}
-                  transition={{ duration: 0.3 }}
-                  className="group relative glass rounded-2xl p-6 border border-white/10 hover:border-blue-500/30 transition-all duration-300 overflow-hidden"
+                  whileHover={{ scale: 1.06, y: -8, boxShadow: '0 20px 48px rgba(59, 130, 246, 0.25)' }}
+                  transition={{ duration: 0.3, type: 'spring', stiffness: 300 }}
+                  className="group relative glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 overflow-hidden card-shadow"
                 >
                   {/* Category Badge */}
-                  <div className="absolute top-0 right-0 px-3 py-1 bg-white/5 border-l border-b border-white/10 rounded-bl-lg">
-                    <span className="text-xs font-semibold text-blue-300 uppercase tracking-wider">
+                  <motion.div 
+                    whileHover={{ backgroundColor: 'rgba(59, 130, 246, 0.15)' }}
+                    className="absolute top-0 right-0 px-4 py-1.5 bg-gradient-to-r from-blue-500/10 to-transparent border-l border-b border-blue-500/30 rounded-bl-lg transition-all duration-300"
+                  >
+                    <span className="text-xs font-bold text-blue-400 uppercase tracking-widest">
                       {achievement.category}
                     </span>
-                  </div>
+                  </motion.div>
 
                   <div className="flex items-start gap-4 pr-20">
                     {/* Icon */}

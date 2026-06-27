@@ -7,14 +7,17 @@ import { motion } from 'framer-motion'
 
 export function SkillsSection() {
   return (
-    <section id="skills" className="relative py-24 md:py-40 overflow-hidden">
+    <section id="skills" className="relative py-32 md:py-48 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-4 mb-16">
-            <p className="text-sm font-semibold text-blue-400 uppercase tracking-wider">Skills</p>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Technologies & Tools</h2>
-            <p className="text-lg text-gray-400 mt-4">The tech stack I work with every day</p>
+          <div className="space-y-6 mb-24">
+            <div className="flex items-center gap-3">
+              <div className="w-2 h-8 rounded-full bg-gradient-to-b from-purple-500 to-blue-500" />
+              <p className="text-xs font-bold text-purple-400 uppercase tracking-widest">Skills</p>
+            </div>
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Technologies & Tools</h2>
+            <p className="text-lg md:text-xl text-gray-400 mt-6">The tech stack I work with every day</p>
           </div>
         </FadeIn>
 
@@ -27,25 +30,26 @@ export function SkillsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
                 viewport={{ once: true, margin: '-100px' }}
-                className="mb-14"
+                className="mb-16"
               >
                 {/* Category Title */}
-                <h3 className="text-lg font-bold text-white mb-6 flex items-center gap-3">
-                  <span className="w-1 h-6 bg-gradient-to-b from-blue-500 to-cyan-500 rounded-full" />
+                <h3 className="text-lg md:text-xl font-bold text-white mb-8 flex items-center gap-4">
+                  <span className="w-1.5 h-7 rounded-full bg-gradient-to-b from-purple-500 to-blue-500" />
                   {category.category}
                 </h3>
 
                 {/* Skills Grid */}
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                   {category.skills.map((skill) => (
                     <motion.div
                       key={skill}
-                      whileHover={{ scale: 1.08, y: -3 }}
+                      whileHover={{ scale: 1.1, y: -4 }}
                       whileTap={{ scale: 0.95 }}
+                      transition={{ duration: 0.2 }}
                       className="group"
                     >
-                      <div className="glass rounded-lg px-4 py-2.5 text-center border border-white/10 hover:border-blue-500/40 transition-all duration-300 cursor-default">
-                        <p className="text-sm font-medium text-white group-hover:text-blue-300 transition-colors truncate">
+                      <div className="glass rounded-lg px-4 py-3 text-center border border-white/12 hover:border-blue-500/50 transition-all duration-300 cursor-default card-shadow group-hover:card-shadow-lg">
+                        <p className="text-sm font-semibold text-white group-hover:text-blue-300 transition-colors truncate">
                           {skill}
                         </p>
                       </div>
