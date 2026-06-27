@@ -2,8 +2,104 @@ import type { Project } from '@/lib/types'
 
 export const featuredProjects: Project[] = [
   {
-    id: '1',
-    title: 'UniMatch',
+    id: '4',
+    title: 'JobSphere',
+    tagline: 'AI-Powered Recruitment Dashboard',
+    description:
+      'A comprehensive recruiting platform with analytics, job listings management, and applicant tracking. Designed for recruiters to streamline hiring workflows and make data-driven decisions.',
+    shortDescription: 'Recruitment management platform',
+    overview:
+      'JobSphere transforms the recruitment process with an intuitive dashboard, real-time analytics, and intelligent applicant tracking. Recruiters can manage jobs, track candidates, and optimize hiring workflows all in one place.',
+    problemSolved:
+      'Recruiters juggle multiple tools to manage hiring. JobSphere consolidates job listings, applicant tracking, and analytics into a single, powerful platform.',
+    myRole:
+      'Led product design and frontend development. Built the analytics dashboard with real-time data visualization, designed the recruitment workflows, and implemented the applicant tracking system.',
+    image: '/projects/jobsphere.jpg',
+    media: {
+      type: 'desktop',
+      placeholder: '📊',
+      description: 'Modern recruitment dashboard with analytics and job listings',
+    },
+    technologies: ['React', 'TypeScript', 'Recharts', 'Tailwind CSS', 'PostgreSQL', 'Node.js', 'Stripe'],
+    features: [
+      {
+        icon: '📈',
+        title: 'Analytics Dashboard',
+        description: 'Real-time metrics on hiring performance and funnel analysis',
+      },
+      {
+        icon: '📋',
+        title: 'Job Management',
+        description: 'Create, publish, and manage job postings across multiple platforms',
+      },
+      {
+        icon: '🎯',
+        title: 'Applicant Tracking',
+        description: 'Track candidates through stages with custom workflows',
+      },
+    ],
+    tags: ['SaaS', 'Analytics', 'Product Design'],
+    links: {
+      live: 'https://jobsphere-ai.com',
+      github: 'https://github.com/manahil-fatima/jobsphere',
+      caseStudy: '#',
+    },
+    layout: 'left',
+    featured: true,
+    year: 2024,
+    category: 'SaaS',
+  },
+  {
+    id: '5',
+    title: 'Charcoal Website Clone',
+    tagline: 'Premium E-Commerce Platform',
+    description:
+      'A modern e-commerce experience inspired by premium shopping platforms. Features product discovery, cart management, and seamless checkout with stunning visual presentation.',
+    shortDescription: 'Premium e-commerce platform',
+    overview:
+      'Built a high-performance e-commerce platform with beautiful product pages, smooth transitions, and an intuitive shopping experience. Focus on conversion optimization and user delight.',
+    problemSolved:
+      'E-commerce sites often struggle with poor user experience and slow performance. This platform prioritizes visual appeal, responsive design, and conversion optimization.',
+    myRole:
+      'Designed the entire user experience, built the product pages, implemented shopping cart, and optimized for mobile. Achieved 90+ Lighthouse scores.',
+    image: '/projects/charcoal.jpg',
+    media: {
+      type: 'desktop',
+      placeholder: '🛍️',
+      description: 'Product showcase with shopping cart and checkout flow',
+    },
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Stripe', 'Shopify'],
+    features: [
+      {
+        icon: '🎨',
+        title: 'Product Pages',
+        description: 'Stunning product presentations with image galleries and details',
+      },
+      {
+        icon: '🛒',
+        title: 'Smart Cart',
+        description: 'Persistent cart with real-time pricing and inventory sync',
+      },
+      {
+        icon: '💳',
+        title: 'Smooth Checkout',
+        description: 'One-page checkout with multiple payment methods',
+      },
+    ],
+    tags: ['E-Commerce', 'Frontend', 'UX Design'],
+    links: {
+      live: 'https://charcoal-shop.com',
+      github: 'https://github.com/manahil-fatima/charcoal',
+      caseStudy: '#',
+    },
+    layout: 'right',
+    featured: true,
+    year: 2024,
+    category: 'E-Commerce',
+  },
+  {
+    id: '2',
+    title: 'MemeIQ',
     tagline: 'AI University Recommendation Platform',
     description:
       'An intelligent university recommendation system that uses machine learning to match students with their ideal universities based on academic profile, interests, and career goals.',
@@ -98,6 +194,54 @@ export const featuredProjects: Project[] = [
     category: 'Social Platform',
   },
   {
+    id: '8',
+    title: 'Typing Arena',
+    tagline: 'Competitive Typing Platform',
+    description:
+      'A competitive typing game and dashboard where users compete in real-time typing races, track statistics, and climb leaderboards. Built with real-time multiplayer capabilities.',
+    shortDescription: 'Typing competition platform',
+    overview:
+      'Typing Arena makes speed typing fun and competitive. Race against others in real-time, track your progress with detailed analytics, and climb global leaderboards.',
+    problemSolved:
+      'Typing practice tools are often boring. Typing Arena gamifies the experience with real-time competition, engaging UI, and meaningful progression tracking.',
+    myRole:
+      'Built the real-time multiplayer system using WebSockets, designed the competitive interface, created the analytics dashboard, and implemented the leaderboard system.',
+    image: '/projects/typing-arena.jpg',
+    media: {
+      type: 'desktop',
+      placeholder: '⌨️',
+      description: 'Typing dashboard with real-time competition and statistics',
+    },
+    technologies: ['React', 'TypeScript', 'WebSocket', 'Recharts', 'Node.js', 'Redis', 'PostgreSQL', 'Tailwind CSS'],
+    features: [
+      {
+        icon: '🏁',
+        title: 'Real-Time Races',
+        description: 'Compete against players worldwide in real-time typing races',
+      },
+      {
+        icon: '📊',
+        title: 'Stats Dashboard',
+        description: 'Detailed analytics on WPM, accuracy, and improvement over time',
+      },
+      {
+        icon: '🏆',
+        title: 'Leaderboards',
+        description: 'Global rankings and seasonal competitions with rewards',
+      },
+    ],
+    tags: ['Competitive Gaming', 'Real-time', 'Analytics'],
+    links: {
+      live: 'https://typingarena-competitive.com',
+      github: 'https://github.com/manahil-fatima/typing-arena',
+      caseStudy: '#',
+    },
+    layout: 'left',
+    featured: true,
+    year: 2025,
+    category: 'Gaming',
+  },
+  {
     id: '3',
     title: 'LockTalk',
     tagline: 'End-to-End Encrypted Messaging Platform',
@@ -144,102 +288,6 @@ export const featuredProjects: Project[] = [
     featured: true,
     year: 2025,
     category: 'Communication',
-  },
-  {
-    id: '4',
-    title: 'JobSphere',
-    tagline: 'AI-Powered Recruitment Dashboard',
-    description:
-      'A comprehensive recruiting platform with analytics, job listings management, and applicant tracking. Designed for recruiters to streamline hiring workflows and make data-driven decisions.',
-    shortDescription: 'Recruitment management platform',
-    overview:
-      'JobSphere transforms the recruitment process with an intuitive dashboard, real-time analytics, and intelligent applicant tracking. Recruiters can manage jobs, track candidates, and optimize hiring workflows all in one place.',
-    problemSolved:
-      'Recruiters juggle multiple tools to manage hiring. JobSphere consolidates job listings, applicant tracking, and analytics into a single, powerful platform.',
-    myRole:
-      'Led product design and frontend development. Built the analytics dashboard with real-time data visualization, designed the recruitment workflows, and implemented the applicant tracking system.',
-    image: '/projects/jobsphere.jpg',
-    media: {
-      type: 'desktop',
-      placeholder: '📊',
-      description: 'Modern recruitment dashboard with analytics and job listings',
-    },
-    technologies: ['React', 'TypeScript', 'Recharts', 'Tailwind CSS', 'PostgreSQL', 'Node.js', 'Stripe'],
-    features: [
-      {
-        icon: '📈',
-        title: 'Analytics Dashboard',
-        description: 'Real-time metrics on hiring performance and funnel analysis',
-      },
-      {
-        icon: '📋',
-        title: 'Job Management',
-        description: 'Create, publish, and manage job postings across multiple platforms',
-      },
-      {
-        icon: '🎯',
-        title: 'Applicant Tracking',
-        description: 'Track candidates through stages with custom workflows',
-      },
-    ],
-    tags: ['SaaS', 'Analytics', 'Product Design'],
-    links: {
-      live: 'https://jobsphere-ai.com',
-      github: 'https://github.com/manahil-fatima/jobsphere',
-      caseStudy: '#',
-    },
-    layout: 'right',
-    featured: true,
-    year: 2024,
-    category: 'SaaS',
-  },
-  {
-    id: '5',
-    title: 'Charcoal Website Clone',
-    tagline: 'Premium E-Commerce Platform',
-    description:
-      'A modern e-commerce experience inspired by premium shopping platforms. Features product discovery, cart management, and seamless checkout with stunning visual presentation.',
-    shortDescription: 'Premium e-commerce platform',
-    overview:
-      'Built a high-performance e-commerce platform with beautiful product pages, smooth transitions, and an intuitive shopping experience. Focus on conversion optimization and user delight.',
-    problemSolved:
-      'E-commerce sites often struggle with poor user experience and slow performance. This platform prioritizes visual appeal, responsive design, and conversion optimization.',
-    myRole:
-      'Designed the entire user experience, built the product pages, implemented shopping cart, and optimized for mobile. Achieved 90+ Lighthouse scores.',
-    image: '/projects/charcoal.jpg',
-    media: {
-      type: 'desktop',
-      placeholder: '🛍️',
-      description: 'Product showcase with shopping cart and checkout flow',
-    },
-    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Stripe', 'Shopify'],
-    features: [
-      {
-        icon: '🎨',
-        title: 'Product Pages',
-        description: 'Stunning product presentations with image galleries and details',
-      },
-      {
-        icon: '🛒',
-        title: 'Smart Cart',
-        description: 'Persistent cart with real-time pricing and inventory sync',
-      },
-      {
-        icon: '💳',
-        title: 'Smooth Checkout',
-        description: 'One-page checkout with multiple payment methods',
-      },
-    ],
-    tags: ['E-Commerce', 'Frontend', 'UX Design'],
-    links: {
-      live: 'https://charcoal-shop.com',
-      github: 'https://github.com/manahil-fatima/charcoal',
-      caseStudy: '#',
-    },
-    layout: 'left',
-    featured: true,
-    year: 2024,
-    category: 'E-Commerce',
   },
   {
     id: '6',
@@ -337,51 +385,51 @@ export const featuredProjects: Project[] = [
     category: 'SaaS',
   },
   {
-    id: '8',
-    title: 'Typing Arena',
-    tagline: 'Competitive Typing Platform',
+    id: '1',
+    title: 'UniMatch',
+    tagline: 'AI University Recommendation Platform',
     description:
-      'A competitive typing game and dashboard where users compete in real-time typing races, track statistics, and climb leaderboards. Built with real-time multiplayer capabilities.',
-    shortDescription: 'Typing competition platform',
+      'An intelligent university recommendation system that uses machine learning to match students with their ideal universities based on academic profile, interests, and career goals.',
+    shortDescription: 'AI-powered university matching platform',
     overview:
-      'Typing Arena makes speed typing fun and competitive. Race against others in real-time, track your progress with detailed analytics, and climb global leaderboards.',
+      'UniMatch revolutionizes the college search process by leveraging advanced AI algorithms to provide personalized university recommendations. The platform analyzes student profiles, preferences, and historical data to surface the best matches, significantly reducing research time.',
     problemSolved:
-      'Typing practice tools are often boring. Typing Arena gamifies the experience with real-time competition, engaging UI, and meaningful progression tracking.',
+      'Students spend hours researching universities without clear guidance. UniMatch eliminates decision paralysis by providing data-driven recommendations tailored to each student\'s unique profile.',
     myRole:
-      'Built the real-time multiplayer system using WebSockets, designed the competitive interface, created the analytics dashboard, and implemented the leaderboard system.',
-    image: '/projects/typing-arena.jpg',
+      'Led the full-stack development and UI/UX design. Architected the recommendation engine, designed the dashboard interface, and implemented real-time preference filtering.',
+    image: '/projects/unimatch.jpg',
     media: {
       type: 'desktop',
-      placeholder: '⌨️',
-      description: 'Typing dashboard with real-time competition and statistics',
+      placeholder: '💻',
+      description: 'AI-powered matching dashboard',
     },
-    technologies: ['React', 'TypeScript', 'WebSocket', 'Recharts', 'Node.js', 'Redis', 'PostgreSQL', 'Tailwind CSS'],
+    technologies: ['React', 'Next.js', 'TypeScript', 'TensorFlow.js', 'Tailwind CSS', 'PostgreSQL', 'Framer Motion'],
     features: [
       {
-        icon: '🏁',
-        title: 'Real-Time Races',
-        description: 'Compete against players worldwide in real-time typing races',
+        icon: '🤖',
+        title: 'AI Matching Algorithm',
+        description: 'Machine learning-powered recommendations based on 50+ data points',
       },
       {
         icon: '📊',
-        title: 'Stats Dashboard',
-        description: 'Detailed analytics on WPM, accuracy, and improvement over time',
+        title: 'Interactive Dashboard',
+        description: 'Real-time data visualization and filtering of university matches',
       },
       {
-        icon: '🏆',
-        title: 'Leaderboards',
-        description: 'Global rankings and seasonal competitions with rewards',
+        icon: '🎯',
+        title: 'Personalized Insights',
+        description: 'Detailed analysis of match compatibility and success rates',
       },
     ],
-    tags: ['Competitive Gaming', 'Real-time', 'Analytics'],
+    tags: ['AI/ML', 'Full Stack', 'Product Design'],
     links: {
-      live: 'https://typingarena-competitive.com',
-      github: 'https://github.com/manahil-fatima/typing-arena',
+      live: 'https://unimatch-ai.com',
+      github: 'https://github.com/manahil-fatima/unimatch',
       caseStudy: '#',
     },
-    layout: 'right',
+    layout: 'left',
     featured: true,
-    year: 2025,
-    category: 'Gaming',
+    year: 'Present',
+    category: 'AI/ML Platform',
   },
 ]
