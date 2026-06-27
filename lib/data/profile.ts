@@ -6,12 +6,12 @@
 import type { Profile, ExperienceEntry, Skill, Project } from '@/lib/types'
 
 export const profileData: Profile = {
-  name: 'Alex Chen',
-  title: 'Senior Product Designer & Frontend Engineer',
-  subtitle: 'Crafting interfaces that bridge design and engineering',
-  bio: 'I build accessible, pixel-perfect digital experiences for the web. With a passion for thoughtful design and robust engineering, I create products that are beautiful and performant.',
-  email: 'hello@alexchen.com',
-  location: 'San Francisco, CA',
+  name: 'Manahil Fatima',
+  title: 'Software Engineering Student & Full Stack Developer',
+  subtitle: 'Building real products that solve real problems',
+  bio: 'I build real software products that solve practical problems. Focused on creating scalable, user-centric solutions that matter. Currently learning new technologies and contributing to open source.',
+  email: 'manahil@example.com',
+  location: 'Lahore, Pakistan',
   social: [
     {
       label: 'GitHub',
