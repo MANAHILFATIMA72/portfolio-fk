@@ -58,6 +58,14 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '7',
+    year: '2026',
+    title: 'Game Development with Unity',
+    description: 'Ventured into game development using Unity engine. Created interactive 2D and 3D games with physics, animations, and multiplayer capabilities.',
+    icon: '🎮',
+    tags: ['Game Dev', 'Unity', 'C#'],
+  },
+  {
+    id: '8',
     year: 'Present',
     title: '8th Semester - Final Year',
     description: 'Current status: 8th Semester with 3.66 CGPA. Working on capstone project and preparing for graduation.',

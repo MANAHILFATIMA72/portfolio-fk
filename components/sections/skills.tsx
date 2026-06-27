@@ -7,17 +7,17 @@ import { motion } from 'framer-motion'
 
 export function SkillsSection() {
   return (
-    <section id="skills" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="skills" className="relative py-16 md:py-24 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-6 mb-24">
+          <div className="space-y-3 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-2 h-8 rounded-full bg-gradient-to-b from-purple-500 to-blue-500" />
               <p className="text-xs font-bold text-purple-400 uppercase tracking-widest">Skills</p>
             </div>
             <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Technologies & Tools</h2>
-            <p className="text-lg md:text-xl text-gray-400 mt-6">The tech stack I work with every day</p>
+            <p className="text-lg md:text-xl text-gray-400 mt-3">The tech stack I work with every day</p>
           </div>
         </FadeIn>
 
@@ -30,10 +30,10 @@ export function SkillsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
                 viewport={{ once: true, margin: '-100px' }}
-                className="mb-16"
+                className="mb-10"
               >
                 {/* Category Title */}
-                <h3 className="text-lg md:text-xl font-bold text-white mb-8 flex items-center gap-4">
+                <h3 className="text-lg md:text-xl font-bold text-white mb-4 flex items-center gap-4">
                   <span className="w-1.5 h-7 rounded-full bg-gradient-to-b from-purple-500 to-blue-500" />
                   {category.category}
                 </h3>
@@ -58,7 +58,7 @@ export function SkillsSection() {
                 </div>
 
                 {index < skillsCategories.length - 1 && (
-                  <div className="mt-10 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+                  <div className="mt-6 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
                 )}
               </motion.div>
             </StaggerItem>

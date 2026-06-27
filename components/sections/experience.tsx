@@ -8,7 +8,7 @@ import { motion } from 'framer-motion'
 
 export function ExperienceSection() {
   return (
-    <section id="experience" className="relative py-24 md:py-40 overflow-hidden">
+    <section id="experience" className="relative py-16 md:py-24 overflow-hidden">
       <Container>
         <FadeIn direction="up">
           <SectionHeader 
@@ -17,7 +17,7 @@ export function ExperienceSection() {
           />
         </FadeIn>
 
-        <div className="mt-20">
+        <div className="mt-12">
           {/* Timeline visualization */}
           <div className="relative">
             {/* Vertical line on larger screens */}

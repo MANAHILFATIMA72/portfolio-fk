@@ -7,7 +7,7 @@ import { motion } from 'framer-motion'
 
 export function ContactSection() {
   return (
-    <section id="contact" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="contact" className="relative py-16 md:py-24 overflow-hidden">
       {/* Premium background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-b from-blue-600/20 to-transparent rounded-full blur-3xl opacity-40" />
@@ -16,8 +16,8 @@ export function ContactSection() {
 
       <Container>
         <FadeIn direction="up">
-          <div className="relative z-10 text-center space-y-16 max-w-4xl mx-auto">
-            <div className="space-y-8">
+          <div className="relative z-10 text-center space-y-8 max-w-4xl mx-auto">
+            <div className="space-y-4">
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -41,7 +41,7 @@ export function ContactSection() {
             </div>
 
             {/* Contact Options */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 py-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 py-6">
               {/* Email */}
               <ScaleIn delay={0.1}>
                 <motion.a
@@ -137,7 +137,7 @@ export function ContactSection() {
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
               <motion.a
                 href={`mailto:${profileData.email}`}
                 whileHover={{ y: -3, boxShadow: '0 16px 32px rgba(59, 130, 246, 0.3)' }}
@@ -156,8 +156,8 @@ export function ContactSection() {
             </div>
 
             {/* Social Links */}
-            <div className="pt-12 border-t border-white/10">
-              <p className="text-sm text-gray-400 mb-6 uppercase tracking-wider font-semibold">
+            <div className="pt-6 border-t border-white/10">
+              <p className="text-sm text-gray-400 mb-4 uppercase tracking-wider font-semibold">
                 Connect on social media
               </p>
               <div className="flex gap-4 justify-center flex-wrap">

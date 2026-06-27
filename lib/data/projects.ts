@@ -46,7 +46,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'left',
     featured: true,
-    year: 2024,
+    year: 'Present',
     category: 'AI/ML Platform',
   },
   {
@@ -94,7 +94,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'right',
     featured: true,
-    year: 2024,
+    year: 2025,
     category: 'Social Platform',
   },
   {
@@ -142,7 +142,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'left',
     featured: true,
-    year: 2023,
+    year: 2025,
     category: 'Communication',
   },
   {
@@ -190,7 +190,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'right',
     featured: true,
-    year: 2023,
+    year: 2024,
     category: 'SaaS',
   },
   {
@@ -238,7 +238,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'left',
     featured: true,
-    year: 2023,
+    year: 2024,
     category: 'E-Commerce',
   },
   {
@@ -285,7 +285,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'right',
     featured: true,
-    year: 2023,
+    year: 2026,
     category: 'Gaming',
   },
   {
@@ -333,7 +333,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'left',
     featured: true,
-    year: 2022,
+    year: 2026,
     category: 'SaaS',
   },
   {
@@ -381,7 +381,7 @@ export const featuredProjects: Project[] = [
     },
     layout: 'right',
     featured: true,
-    year: 2022,
+    year: 2025,
     category: 'Gaming',
   },
 ]
