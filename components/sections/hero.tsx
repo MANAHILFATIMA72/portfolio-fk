@@ -1,56 +1,81 @@
+'use client'
+
 import { Container } from '@/components/common/container'
 import { GradientText } from '@/components/common/gradient-text'
-import { FadeIn } from '@/components/motion'
+import { FadeIn, ScaleIn } from '@/components/motion'
 import { profileData } from '@/lib/data/profile'
 import Link from 'next/link'
+import { motion } from 'framer-motion'
 
 export function HeroSection() {
   return (
-    <section id="hero" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl" />
+      </div>
+
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center min-h-[600px] md:min-h-[700px]">
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Left Content */}
           <FadeIn direction="up" delay={0.1}>
             <div className="space-y-8">
-              <div className="space-y-4">
-                <p className="text-sm font-medium text-blue-400 uppercase tracking-widest">
-                  Welcome to my portfolio
-                </p>
-                <h1 className="text-6xl md:text-7xl font-bold tracking-tight leading-tight space-y-2">
+              <div className="space-y-6">
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 0.2 }}
+                  className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/5 border border-white/10 w-fit"
+                >
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-pulse absolute inline-flex h-full w-full rounded-full bg-blue-400" />
+                    <span className="animate-pulse absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75" />
+                  </span>
+                  <p className="text-sm font-medium text-white">Open to opportunities</p>
+                </motion.div>
+
+                <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-tight">
                   <span className="block">{profileData.name}</span>
-                  <span className="block">
+                  <span className="block mt-2">
                     <GradientText>{profileData.title}</GradientText>
                   </span>
                 </h1>
               </div>
 
-              <p className="text-xl text-gray-400 leading-relaxed max-w-xl">
+              <p className="text-lg md:text-xl text-gray-400 leading-relaxed max-w-xl">
                 {profileData.bio}
               </p>
 
-              <div className="flex flex-wrap gap-4 pt-4">
-                <Link
-                  href="#projects"
-                  className="px-8 py-3 rounded-lg bg-white text-black font-medium hover:bg-gray-100 transition-colors"
-                >
-                  View My Work
-                </Link>
-                <Link
-                  href="#contact"
-                  className="px-8 py-3 rounded-lg border border-white/20 text-white hover:bg-white/10 transition-colors"
-                >
-                  Get in Touch
-                </Link>
+              <div className="flex flex-wrap gap-4 pt-8">
+                <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                  <Link
+                    href="#projects"
+                    className="px-8 py-4 rounded-xl bg-white text-black font-semibold hover:bg-gray-100 transition-colors inline-block"
+                  >
+                    View My Work
+                  </Link>
+                </motion.div>
+                <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+                  <Link
+                    href="#contact"
+                    className="px-8 py-4 rounded-xl border border-white/20 text-white hover:bg-white/10 transition-colors inline-block font-semibold"
+                  >
+                    Get in Touch
+                  </Link>
+                </motion.div>
               </div>
 
               {/* Social Links */}
-              <div className="flex items-center gap-4 pt-8">
+              <div className="flex items-center gap-6 pt-8">
                 {profileData.social.map((link) => (
-                  <a
+                  <motion.a
                     key={link.label}
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
+                    whileHover={{ scale: 1.2, rotate: 5 }}
+                    whileTap={{ scale: 0.95 }}
                     className="text-gray-400 hover:text-white transition-colors"
                     aria-label={link.label}
                   >
@@ -67,7 +92,7 @@ export function HeroSection() {
                       )}
                       {link.icon === 'twitter' && (
                         <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                          <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                          <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417a9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
                         </svg>
                       )}
                       {link.icon === 'mail' && (
@@ -76,26 +101,55 @@ export function HeroSection() {
                         </svg>
                       )}
                     </div>
-                  </a>
+                  </motion.a>
                 ))}
               </div>
             </div>
           </FadeIn>
 
-          {/* Right Placeholder */}
-          <FadeIn direction="down" delay={0.2}>
-            <div className="hidden md:flex items-center justify-center">
-              <div className="relative w-full aspect-square">
-                <div className="absolute inset-0 glass rounded-2xl" />
+          {/* Right Visual */}
+          <ScaleIn delay={0.3}>
+            <div className="hidden lg:flex items-center justify-center">
+              <div className="relative w-full max-w-md aspect-square">
+                {/* Outer glow ring */}
+                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 blur-2xl" />
+                
+                {/* Glass morphism container */}
+                <div className="absolute inset-0 glass rounded-3xl border border-white/20" />
+                
+                {/* Inner content */}
                 <div className="relative h-full flex items-center justify-center">
-                  <p className="text-gray-500 text-center">
-                    Featured Image Coming Soon
-                  </p>
+                  <div className="text-center space-y-4">
+                    <div className="text-6xl">💼</div>
+                    <p className="text-gray-300 font-medium">Premium Portfolio</p>
+                    <p className="text-sm text-gray-500">Scroll to explore</p>
+                  </div>
                 </div>
               </div>
             </div>
-          </FadeIn>
+          </ScaleIn>
         </div>
+
+        {/* Scroll Indicator */}
+        <motion.div
+          animate={{ y: [0, 10, 0] }}
+          transition={{ repeat: Infinity, duration: 2 }}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        >
+          <svg
+            className="w-6 h-6 text-white/30"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M19 14l-7 7m0 0l-7-7m7 7V3"
+            />
+          </svg>
+        </motion.div>
       </Container>
     </section>
   )
