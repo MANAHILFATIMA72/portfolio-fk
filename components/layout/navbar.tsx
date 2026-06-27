@@ -71,15 +71,24 @@ export function Navbar() {
               ))}
             </div>
 
-            {/* CTA Button */}
-            <div className="hidden md:flex items-center gap-4">
+            {/* CTA Buttons */}
+            <div className="hidden md:flex items-center gap-3">
+              <motion.a
+                href="/resume/manahil-fatima-resume.pdf"
+                download
+                whileHover={{ y: -2 }}
+                whileTap={{ y: 0 }}
+                className="px-5 py-2.5 rounded-lg glass border border-white/20 text-white font-medium text-sm hover:border-white/40 transition-all duration-300"
+              >
+                Resume
+              </motion.a>
               <motion.a
                 href="#contact"
                 whileHover={{ y: -2, boxShadow: '0 12px 24px rgba(59, 130, 246, 0.2)' }}
                 whileTap={{ y: 0 }}
                 className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-white to-gray-100 text-black font-semibold text-sm hover:shadow-lg transition-all duration-300"
               >
-                Get in Touch
+                Contact
               </motion.a>
             </div>
 

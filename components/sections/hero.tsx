@@ -3,6 +3,7 @@
 import { Container } from '@/components/common/container'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { profileData } from '@/lib/data/profile'
 
 export function HeroSection() {
   const roles = ['Software Engineering Student', 'Full-Stack Developer', 'Mobile Developer', 'AI Enthusiast']
@@ -118,7 +119,8 @@ export function HeroSection() {
               </motion.div>
               <motion.div whileHover={{ y: -3 }} whileTap={{ y: 0 }}>
                 <a
-                  href="/resume.pdf"
+                  href={profileData.resume}
+                  download
                   className="px-8 py-4 rounded-lg glass border border-white/30 text-white font-semibold hover:border-white/50 transition-all duration-300 inline-block text-center"
                 >
                   Download Resume
@@ -129,36 +131,22 @@ export function HeroSection() {
             {/* Secondary Links */}
             <motion.div
               variants={itemVariants}
-              className="flex items-center gap-6 pt-8"
+              className="flex items-center gap-6 pt-8 flex-wrap"
             >
-              <motion.a
-                href="https://github.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.15, y: -3 }}
-                whileTap={{ scale: 0.95 }}
-                className="text-gray-400 hover:text-white transition-colors font-medium text-sm"
-              >
-                GitHub
-              </motion.a>
-              <motion.a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.15, y: -3 }}
-                whileTap={{ scale: 0.95 }}
-                className="text-gray-400 hover:text-white transition-colors font-medium text-sm"
-              >
-                LinkedIn
-              </motion.a>
-              <motion.a
-                href="mailto:hello@example.com"
-                whileHover={{ scale: 1.15, y: -3 }}
-                whileTap={{ scale: 0.95 }}
-                className="text-gray-400 hover:text-white transition-colors font-medium text-sm"
-              >
-                Email
-              </motion.a>
+              {profileData.social.map((social) => (
+                <motion.a
+                  key={social.label}
+                  href={social.url}
+                  target={social.url.startsWith('http') ? '_blank' : undefined}
+                  rel={social.url.startsWith('http') ? 'noopener noreferrer' : undefined}
+                  download={social.label === 'Resume'}
+                  whileHover={{ scale: 1.15, y: -3 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="text-gray-400 hover:text-white transition-colors font-medium text-sm"
+                >
+                  {social.label}
+                </motion.a>
+              ))}
             </motion.div>
           </motion.div>
 

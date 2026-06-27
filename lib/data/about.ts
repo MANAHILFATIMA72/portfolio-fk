@@ -4,12 +4,12 @@ export interface QuickFact {
 }
 
 export const aboutData = {
-  intro: 'I am a passionate Software Engineering student in my 8th semester at FAST-NUCES Lahore, Pakistan, with a strong focus on building scalable, user-centric solutions.',
-  summary: 'Currently diving deep into full-stack development, mobile applications, and AI technologies. I believe in learning by building real projects and contributing to open source communities.',
+  intro: 'I am a Software Engineering student at COMSATS University Lahore, currently in my 8th semester with a CGPA of 3.66. I specialize in building scalable, user-centric solutions using modern web technologies.',
+  summary: 'Started my engineering journey in February 2023 and have since developed a strong foundation in full-stack development, mobile applications, and AI technologies. I learn by building real projects, contributing to open source, and solving practical problems. My approach focuses on clean code, performance optimization, and creating products that matter.',
   quickFacts: [
     {
-      label: 'Education',
-      value: 'Software Engineering Student',
+      label: 'University',
+      value: 'COMSATS Lahore',
     },
     {
       label: 'Semester',
@@ -20,24 +20,24 @@ export const aboutData = {
       value: '3.66',
     },
     {
+      label: 'Started',
+      value: 'February 2023',
+    },
+    {
+      label: 'Specialization',
+      value: 'Full Stack',
+    },
+    {
       label: 'Location',
       value: 'Lahore, Pakistan',
     },
     {
-      label: 'Specialization',
-      value: 'Full Stack Developer',
+      label: 'Projects',
+      value: '8+ Completed',
     },
     {
-      label: 'Interest',
-      value: 'Mobile & AI',
-    },
-    {
-      label: 'Passion',
-      value: 'Open Source',
-    },
-    {
-      label: 'Role Model',
-      value: 'Problem Solver',
+      label: 'Focus',
+      value: 'Real Products',
     },
   ],
 }
