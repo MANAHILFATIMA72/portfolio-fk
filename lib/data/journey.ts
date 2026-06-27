@@ -18,7 +18,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '2',
-    year: '2023',
+    year: '2024',
     title: 'Web Development Foundation',
     description: 'Mastered HTML, CSS, JavaScript. Built first web projects and learned modern development practices with React.',
     icon: '🌐',
@@ -26,7 +26,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '3',
-    year: '2023',
+    year: '2024',
     title: 'Full Stack Development',
     description: 'Developed end-to-end applications using Next.js, TypeScript, Node.js, and databases. Created projects from concept to deployment.',
     icon: '⚙️',
@@ -34,7 +34,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '4',
-    year: '2024',
+    year: '2025',
     title: 'Mobile Development',
     description: 'Ventured into mobile development with Flutter. Built cross-platform iOS and Android applications.',
     icon: '📱',
@@ -42,7 +42,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '5',
-    year: '2024',
+    year: '2025',
     title: 'AI & ML Exploration',
     description: 'Explored Machine Learning and AI integrations. Created intelligent systems using Python and modern AI frameworks.',
     icon: '🤖',
@@ -50,7 +50,7 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     id: '6',
-    year: '2024',
+    year: '2026',
     title: 'Portfolio Projects',
     description: 'Built portfolio of real-world projects: UniMatch, MemeIQ, LockTalk, JobSphere, and more showcasing diverse skill sets.',
     icon: '🎯',

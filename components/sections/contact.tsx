@@ -51,8 +51,10 @@ export function ContactSection() {
                   className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
                 >
                   <div className="flex flex-col items-center gap-4 text-center">
-                    <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
-                      ✉️
+                    <motion.div whileHover={{ scale: 1.2 }} className="w-12 h-12 text-blue-400">
+                      <svg className="w-full h-full" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                      </svg>
                     </motion.div>
                     <div>
                       <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Email</p>
@@ -75,8 +77,10 @@ export function ContactSection() {
                   className="group glass rounded-2xl p-8 border border-white/12 hover:border-green-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
                 >
                   <div className="flex flex-col items-center gap-4 text-center">
-                    <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
-                      💬
+                    <motion.div whileHover={{ scale: 1.2 }} className="w-12 h-12 text-green-400">
+                      <svg className="w-full h-full" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-1.567.905-2.889 2.236-3.856 3.864-1.185 1.993-1.45 4.244-.74 6.3.815 2.322 2.5 4.125 4.643 5.02 2.143.897 4.617.833 6.74-.19 1.567-.74 2.889-1.838 3.756-3.248 1.096-1.807 1.522-3.928 1.2-6.01-.325-2.085-1.425-3.973-3.03-5.31-1.604-1.337-3.754-2.08-5.968-2.2z" />
+                      </svg>
                     </motion.div>
                     <div>
                       <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">WhatsApp</p>
