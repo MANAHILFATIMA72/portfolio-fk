@@ -20,15 +20,38 @@ export interface SocialLink {
   icon: string
 }
 
+export interface ProjectFeature {
+  icon: string
+  title: string
+  description: string
+}
+
+export interface ProjectMedia {
+  type: 'mobile' | 'laptop' | 'desktop' | 'tablet' | 'image' | 'video' | 'gallery' | 'diagram'
+  placeholder: string
+  description?: string
+}
+
 export interface Project {
   id: string
   title: string
+  tagline: string
   description: string
   shortDescription: string
+  overview: string
+  problemSolved: string
+  myRole: string
   image: string
+  media: ProjectMedia
+  technologies: string[]
+  features: ProjectFeature[]
   tags: string[]
-  link?: string
-  github?: string
+  links: {
+    live?: string
+    github?: string
+    caseStudy?: string
+  }
+  layout: 'left' | 'right' | 'full'
   featured: boolean
   year: number
   category: string
