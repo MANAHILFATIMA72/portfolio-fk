@@ -13,25 +13,25 @@ export function HeroSection() {
       id: 1,
       code: 'const buildGreatProducts = () => {',
       delay: 0,
-      position: 'top-20 left-0',
+      position: 'top-12 left-0',
     },
     {
       id: 2,
       code: 'return <passion + expertise />',
       delay: 0.2,
-      position: 'top-40 right-10',
+      position: 'top-40 right-5',
     },
     {
       id: 3,
       code: '}',
       delay: 0.4,
-      position: 'bottom-32 left-5',
+      position: 'bottom-40 left-8',
     },
     {
       id: 4,
       code: 'async function solveProblems() {}',
       delay: 0.1,
-      position: 'bottom-20 right-0',
+      position: 'bottom-12 right-0',
     },
   ]
 

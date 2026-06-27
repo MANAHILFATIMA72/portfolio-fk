@@ -41,7 +41,7 @@ export function ContactSection() {
             </div>
 
             {/* Contact Options */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 py-12">
               {/* Email */}
               <ScaleIn delay={0.1}>
                 <motion.a
@@ -50,13 +50,13 @@ export function ContactSection() {
                   whileTap={{ scale: 0.95 }}
                   className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
                 >
-                  <div className="flex items-center gap-4">
+                  <div className="flex flex-col items-center gap-4 text-center">
                     <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
                       ✉️
                     </motion.div>
-                    <div className="text-left">
-                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Send me an email</p>
-                      <p className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
+                    <div>
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Email</p>
+                      <p className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors break-all">
                         {profileData.email}
                       </p>
                     </div>
@@ -64,21 +64,67 @@ export function ContactSection() {
                 </motion.a>
               </ScaleIn>
 
-              {/* Calendar */}
+              {/* WhatsApp */}
+              <ScaleIn delay={0.15}>
+                <motion.a
+                  href={`https://wa.me/923253539735?text=Hi%20Manahil`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.08, y: -8, boxShadow: '0 20px 48px rgba(34, 197, 94, 0.2)' }}
+                  whileTap={{ scale: 0.95 }}
+                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-green-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
+                >
+                  <div className="flex flex-col items-center gap-4 text-center">
+                    <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
+                      💬
+                    </motion.div>
+                    <div>
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">WhatsApp</p>
+                      <p className="text-sm font-bold text-white group-hover:text-green-300 transition-colors">
+                        +92 325 3539735
+                      </p>
+                    </div>
+                  </div>
+                </motion.a>
+              </ScaleIn>
+
+              {/* Phone */}
               <ScaleIn delay={0.2}>
+                <motion.a
+                  href={`tel:+923253539735`}
+                  whileHover={{ scale: 1.08, y: -8, boxShadow: '0 20px 48px rgba(59, 130, 246, 0.2)' }}
+                  whileTap={{ scale: 0.95 }}
+                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
+                >
+                  <div className="flex flex-col items-center gap-4 text-center">
+                    <motion.div whileHover={{ scale: 1.2 }} className="text-5xl">
+                      📞
+                    </motion.div>
+                    <div>
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Call Me</p>
+                      <p className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors">
+                        +92 325 3539735
+                      </p>
+                    </div>
+                  </div>
+                </motion.a>
+              </ScaleIn>
+
+              {/* Calendar */}
+              <ScaleIn delay={0.25}>
                 <motion.button
                   whileHover={{ scale: 1.08, y: -8, boxShadow: '0 20px 48px rgba(59, 130, 246, 0.2)' }}
                   whileTap={{ scale: 0.95 }}
-                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg text-left w-full"
+                  className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow hover:card-shadow-lg"
                 >
-                  <div className="flex items-center gap-4">
+                  <div className="flex flex-col items-center gap-4 text-center">
                     <motion.div whileHover={{ scale: 1.2, rotate: 5 }} className="text-5xl">
                       📅
                     </motion.div>
-                    <div className="text-left">
-                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Schedule a call</p>
-                      <p className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
-                        Book a meeting
+                    <div>
+                      <p className="text-xs text-gray-500 uppercase font-semibold tracking-wider mb-1">Schedule</p>
+                      <p className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors">
+                        Book a call
                       </p>
                     </div>
                   </div>
