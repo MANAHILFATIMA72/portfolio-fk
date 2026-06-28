@@ -7,11 +7,11 @@ import { motion } from 'framer-motion'
 
 export function AboutSection() {
   return (
-    <section id="about" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="about" className="relative py-16 md:py-24 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-6 mb-24">
+          <div className="space-y-3 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-2 h-8 rounded-full bg-gradient-to-b from-blue-500 to-cyan-500" />
               <p className="text-xs font-bold text-blue-400 uppercase tracking-widest">About</p>
@@ -29,14 +29,14 @@ export function AboutSection() {
 
         {/* Summary */}
         <FadeIn direction="up" delay={0.2}>
-          <p className="text-lg text-gray-400 leading-relaxed max-w-4xl mt-8">
+          <p className="text-lg text-gray-400 leading-relaxed max-w-4xl mt-4">
             {aboutData.summary}
           </p>
         </FadeIn>
 
         {/* Quick Facts Grid */}
-        <div className="mt-24">
-          <div className="flex items-center gap-3 mb-12">
+        <div className="mt-12">
+          <div className="flex items-center gap-3 mb-6">
             <div className="w-1.5 h-6 rounded-full bg-gradient-to-b from-cyan-500 to-transparent" />
             <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Quick Facts</p>
           </div>

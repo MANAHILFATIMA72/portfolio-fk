@@ -7,22 +7,22 @@ import { motion } from 'framer-motion'
 
 export function JourneySection() {
   return (
-    <section id="journey" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="journey" className="relative py-16 md:py-24 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-6 mb-24">
+          <div className="space-y-3 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-2 h-8 rounded-full bg-gradient-to-b from-cyan-500 to-blue-500" />
               <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Journey</p>
             </div>
             <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Engineering Timeline</h2>
-            <p className="text-lg md:text-xl text-gray-400 mt-6">My path from learning to building real products</p>
+            <p className="text-lg md:text-xl text-gray-400 mt-4">My path from learning to building real products</p>
           </div>
         </FadeIn>
 
         {/* Timeline */}
-        <div className="relative mt-24">
+        <div className="relative mt-12">
           {/* Vertical Line */}
           <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500/60 via-blue-500/30 to-transparent transform -translate-x-1/2" />
 

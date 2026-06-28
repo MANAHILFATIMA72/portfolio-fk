@@ -14,22 +14,22 @@ export function AchievementsSection() {
   }
 
   return (
-    <section id="achievements" className="relative py-32 md:py-48 overflow-hidden">
+    <section id="achievements" className="relative py-16 md:py-24 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">
-          <div className="space-y-6 mb-24">
+          <div className="space-y-3 mb-12">
             <div className="flex items-center gap-3">
               <div className="w-2 h-8 rounded-full bg-gradient-to-b from-cyan-500 to-purple-500" />
               <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Achievements</p>
             </div>
             <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Recognition & Awards</h2>
-            <p className="text-lg md:text-xl text-gray-400 mt-6">Accomplishments throughout my journey</p>
+            <p className="text-lg md:text-xl text-gray-400 mt-3">Accomplishments throughout my journey</p>
           </div>
         </FadeIn>
 
         {/* Achievements Grid */}
-        <StaggerContainer staggerDelay={0.1} className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <StaggerContainer staggerDelay={0.1} className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
           {achievements.map((achievement) => {
             const colors = categoryColors[achievement.category]
             return (

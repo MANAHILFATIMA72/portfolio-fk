@@ -10,24 +10,24 @@ export const profileData: Profile = {
   title: 'Software Engineering Student & Full Stack Developer',
   subtitle: 'Building real products that solve real problems',
   bio: 'I build real software products that solve practical problems. Focused on creating scalable, user-centric solutions that matter. Currently learning new technologies and contributing to open source.',
-  email: 'manahilf@comsats.edu.pk',
-  phone: '+92 300 XXXXXXX',
+  email: 'manahilfatima72809@gmail.com',
+  phone: '+92 325 3539735',
   location: 'Lahore, Pakistan',
   resume: '/resume/manahil-fatima-resume.pdf',
   social: [
     {
       label: 'GitHub',
-      url: 'https://github.com/manahil-fatima',
+      url: 'https://github.com/MANAHILFATIMA72',
       icon: 'github',
     },
     {
       label: 'LinkedIn',
-      url: 'https://linkedin.com/in/manahil-fatima',
+      url: 'https://www.linkedin.com/in/manahilfatima-dev/',
       icon: 'linkedin',
     },
     {
       label: 'Email',
-      url: 'mailto:manahilf@comsats.edu.pk',
+      url: 'mailto:manahilfatima72809@gmail.com',
       icon: 'mail',
     },
     {

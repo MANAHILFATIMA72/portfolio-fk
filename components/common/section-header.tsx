@@ -15,7 +15,7 @@ export function SectionHeader({
   className,
 }: SectionHeaderProps) {
   return (
-    <div className={cn('space-y-6', className)}>
+    <div className={cn('space-y-3', className)}>
       <div className="space-y-2">
         {subtitle && (
           <p className="text-sm font-medium text-blue-400 uppercase tracking-widest">
