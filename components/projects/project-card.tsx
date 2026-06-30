@@ -190,6 +190,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             placeholder={project.media.placeholder}
             description={project.media.description}
             delay={0.3}
+            videoSrc={project.videoSrc}
           />
         </motion.div>
 
@@ -202,6 +203,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             type={project.media.type}
             placeholder={project.media.placeholder}
             description={project.media.description}
+            videoSrc={project.videoSrc}
           />
         </motion.div>
       </div>

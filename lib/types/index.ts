@@ -9,7 +9,9 @@ export interface Profile {
   subtitle: string
   bio: string
   email: string
+  phone?: string
   location: string
+  resume?: string
   social: SocialLink[]
   image?: string
 }
@@ -35,25 +37,28 @@ export interface ProjectMedia {
 export interface Project {
   id: string
   title: string
-  tagline: string
+  tagline?: string
   description: string
   shortDescription: string
-  overview: string
-  problemSolved: string
-  myRole: string
+  overview?: string
+  problemSolved?: string
+  myRole?: string
   image: string
-  media: ProjectMedia
-  technologies: string[]
-  features: ProjectFeature[]
+  media?: ProjectMedia
+  videoSrc?: string
+  technologies?: string[]
+  features?: ProjectFeature[]
   tags: string[]
-  links: {
+  link?: string
+  github?: string
+  links?: {
     live?: string
     github?: string
     caseStudy?: string
   }
-  layout: 'left' | 'right' | 'full'
+  layout?: 'left' | 'right' | 'full'
   featured: boolean
-  year: number
+  year: number | string
   category: string
 }
 

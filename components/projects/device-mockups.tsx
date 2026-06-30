@@ -7,9 +7,10 @@ interface DeviceMockupProps {
   placeholder: string
   description?: string
   delay?: number
+  videoSrc?: string
 }
 
-export function DeviceMockup({ type, placeholder, description, delay = 0 }: DeviceMockupProps) {
+export function DeviceMockup({ type, placeholder, description, delay = 0, videoSrc }: DeviceMockupProps) {
   const containerVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
@@ -119,6 +120,37 @@ export function DeviceMockup({ type, placeholder, description, delay = 0 }: Devi
           {/* Bezel for tablet */}
           {isTablet && (
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-2 w-16 h-2 rounded-full bg-gray-700" />
+          )}
+        </div>
+      </motion.div>
+    )
+  }
+
+  // Video
+  if (type === 'video') {
+    return (
+      <motion.div
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: '-100px' }}
+        className="w-full max-w-3xl mx-auto"
+      >
+        <div className="rounded-2xl glass border border-white/10 aspect-video flex items-center justify-center shadow-2xl overflow-hidden">
+          {videoSrc ? (
+            <video
+              src={videoSrc}
+              controls
+              autoPlay
+              loop
+              muted
+              className="w-full h-full object-cover"
+            />
+          ) : (
+            <div className="text-center space-y-3">
+              <div className="text-7xl">{placeholder}</div>
+              {description && <p className="text-gray-300 text-sm">{description}</p>}
+            </div>
           )}
         </div>
       </motion.div>

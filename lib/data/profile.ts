@@ -13,7 +13,7 @@ export const profileData: Profile = {
   email: 'manahilfatima72809@gmail.com',
   phone: '+92 325 3539735',
   location: 'Lahore, Pakistan',
-  resume: '/resume/manahil-fatima-resume.pdf',
+  resume: '/resume/Manahil_fatima.pdf',
   social: [
     {
       label: 'GitHub',
@@ -32,7 +32,7 @@ export const profileData: Profile = {
     },
     {
       label: 'Resume',
-      url: '/resume/manahil-fatima-resume.pdf',
+      url: '/resume/Manahil_fatima.pdf',
       icon: 'download',
     },
   ],

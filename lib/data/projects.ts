@@ -64,10 +64,11 @@ export const featuredProjects: Project[] = [
       'Designed the entire user experience, built the product pages, implemented shopping cart, and optimized for mobile. Achieved 90+ Lighthouse scores.',
     image: '/projects/charcoal.jpg',
     media: {
-      type: 'desktop',
+      type: 'video',
       placeholder: '🛍️',
       description: 'Product showcase with shopping cart and checkout flow',
     },
+    videoSrc: '/media/videos/Charcoal video.mp4',
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Stripe', 'Shopify'],
     features: [
       {
