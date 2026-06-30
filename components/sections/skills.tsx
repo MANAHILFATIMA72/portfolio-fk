@@ -7,7 +7,7 @@ import { motion } from 'framer-motion'
 
 export function SkillsSection() {
   return (
-    <section id="skills" className="relative py-16 md:py-24 overflow-hidden">
+    <section id="skills" className="relative py-12 md:py-16 overflow-hidden">
       <Container>
         {/* Section Header */}
         <FadeIn direction="up">

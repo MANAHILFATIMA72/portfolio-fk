@@ -11,7 +11,7 @@ export function FeaturedProjectsSection() {
   return (
     <section id="projects" className="relative overflow-hidden">
       {/* Section Intro */}
-      <Container className="py-24 md:py-40">
+      <Container className="py-12 md:py-16">
         <FadeIn direction="up">
           <SectionHeader
             title="Featured Projects"
@@ -48,7 +48,7 @@ export function FeaturedProjectsSection() {
       </div>
 
       {/* CTA Section */}
-      <Container className="py-24 md:py-40">
+      <Container className="py-12 md:py-16">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

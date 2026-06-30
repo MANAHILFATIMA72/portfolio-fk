@@ -68,7 +68,7 @@ export const featuredProjects: Project[] = [
       placeholder: '🛍️',
       description: 'Product showcase with shopping cart and checkout flow',
     },
-    videoSrc: '/media/videos/Charcoal video.mp4',
+    videoSrc: '/media/videos/Charcoal%20video.mp4',
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Stripe', 'Shopify'],
     features: [
       {

@@ -74,7 +74,7 @@ export function Navbar() {
             {/* CTA Buttons */}
             <div className="hidden md:flex items-center gap-3">
               <motion.a
-                href="/resume/Manahil_fatima.pdf"
+                href="/resume/Manahil_Fatima.pdf"
                 download
                 whileHover={{ y: -2 }}
                 whileTap={{ y: 0 }}
