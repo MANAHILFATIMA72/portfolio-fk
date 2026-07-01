@@ -5,35 +5,31 @@ export interface SkillCategory {
 
 export const skillsCategories: SkillCategory[] = [
   {
-    category: 'Programming Languages',
-    skills: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++', 'Dart', 'SQL'],
+    category: 'Languages',
+    skills: ['JavaScript', 'Python', 'Java', 'C', 'C#', 'TypeScript'],
   },
   {
     category: 'Frontend',
-    skills: ['React', 'Next.js', 'Vue.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Framer Motion', 'Redux'],
+    skills: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'EJS'],
   },
   {
-    category: 'Backend',
-    skills: ['Node.js', 'Express', 'Firebase', 'MongoDB', 'PostgreSQL', 'REST APIs', 'GraphQL'],
+    category: 'Mobile & Game',
+    skills: ['React Native', 'Flutter', 'Unity', 'C#', 'Android', 'iOS'],
   },
   {
-    category: 'Mobile',
-    skills: ['Flutter', 'React Native', 'iOS', 'Android', 'Cross-platform'],
+    category: 'Backend & APIs',
+    skills: ['Node.js', 'Express.js', 'Python/FastAPI', 'REST APIs', 'Socket.io', 'Google OAuth'],
   },
   {
-    category: 'Databases',
-    skills: ['MongoDB', 'PostgreSQL', 'Firebase', 'Supabase', 'Redis', 'MySQL'],
+    category: 'Databases & Cloud',
+    skills: ['MongoDB', 'Supabase', 'Firebase', 'Cloudflare R2', 'Firebase Storage'],
   },
   {
-    category: 'Cloud & DevOps',
-    skills: ['Vercel', 'Netlify', 'AWS', 'Google Cloud', 'Docker', 'GitHub Actions', 'CI/CD'],
+    category: 'Deployment',
+    skills: ['Render', 'Railway', 'Koyeb', 'Vercel'],
   },
   {
-    category: 'Tools & Platforms',
-    skills: ['Git', 'GitHub', 'VS Code', 'Figma', 'Postman', 'Terminal', 'Linux', 'Mac'],
-  },
-  {
-    category: 'AI & ML',
-    skills: ['Machine Learning', 'Deep Learning', 'TensorFlow', 'PyTorch', 'NLP', 'Computer Vision'],
+    category: 'Design & Documentation',
+    skills: ['Figma', 'FigJam', 'Canva', 'Adobe Illustrator', 'Mermaid', 'draw.io', 'BPMN'],
   },
 ]

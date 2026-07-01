@@ -12,9 +12,8 @@ export function Footer() {
     { label: 'Hero', href: '#hero' },
     { label: 'About', href: '#about' },
     { label: 'Projects', href: '#projects' },
-    { label: 'Experience', href: '#experience' },
     { label: 'Skills', href: '#skills' },
-    { label: 'Achievements', href: '#achievements' },
+    { label: 'Contact', href: '#contact' },
   ]
 
   return (

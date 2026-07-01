@@ -7,9 +7,9 @@ import type { Profile, ExperienceEntry, Skill, Project } from '@/lib/types'
 
 export const profileData: Profile = {
   name: 'Manahil Fatima',
-  title: 'Software Engineering Student & Full Stack Developer',
-  subtitle: 'Building real products that solve real problems',
-  bio: 'I build real software products that solve practical problems. Focused on creating scalable, user-centric solutions that matter. Currently learning new technologies and contributing to open source.',
+  title: 'Full-Stack & Mobile Developer',
+  subtitle: 'Building AI-powered solutions, mobile apps & games',
+  bio: 'Software Engineering student at COMSATS University Islamabad with 3.66 CGPA. I build full-stack web applications, React Native/Flutter mobile apps, and Unity games. Experienced with real-time systems, authentication, and AI-integrated platforms. 10+ projects completed using React.js, Node.js, Python/FastAPI, and cloud deployment on Render & Railway.',
   email: 'manahilfatima72809@gmail.com',
   phone: '+92 325 3539735',
   location: 'Lahore, Pakistan',

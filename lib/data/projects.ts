@@ -2,96 +2,185 @@ import type { Project } from '@/lib/types'
 
 export const featuredProjects: Project[] = [
   {
-    id: '4',
-    title: 'JobSphere',
-    tagline: 'AI-Powered Recruitment Dashboard',
+    id: '1',
+    title: 'UniMatch',
+    tagline: 'Personalized University Ranking System',
     description:
-      'A comprehensive recruiting platform with analytics, job listings management, and applicant tracking. Designed for recruiters to streamline hiring workflows and make data-driven decisions.',
-    shortDescription: 'Recruitment management platform',
+      'AI-integrated platform that scores and ranks universities against academic profile, financial constraints, geographic preference, and career goals. Solves one-size-fits-all university search problem.',
+    shortDescription: 'AI university recommendation platform',
     overview:
-      'JobSphere transforms the recruitment process with an intuitive dashboard, real-time analytics, and intelligent applicant tracking. Recruiters can manage jobs, track candidates, and optimize hiring workflows all in one place.',
+      'Backend-driven university recommendation platform combining separate university attributes dataset with QS/THE/ARWU-style ranking metrics. React handles student input, Python/FastAPI handles preprocessing, filtering, and scoring.',
     problemSolved:
-      'Recruiters juggle multiple tools to manage hiring. JobSphere consolidates job listings, applicant tracking, and analytics into a single, powerful platform.',
+      'Students struggle with ineffective university search tools. UniMatch provides data-driven personalized recommendations based on individual profiles and goals.',
     myRole:
-      'Led product design and frontend development. Built the analytics dashboard with real-time data visualization, designed the recruitment workflows, and implemented the applicant tracking system.',
-    image: '/projects/jobsphere.jpg',
+      'Led full-stack development, architected ranking pipeline, built React frontend for student input, implemented Python/FastAPI backend for data processing.',
+    image: '/projects/unimatch.jpg',
     media: {
       type: 'desktop',
-      placeholder: '📊',
-      description: 'Modern recruitment dashboard with analytics and job listings',
+      placeholder: '🎓',
+      description: 'University matching dashboard with AI recommendations',
     },
-    technologies: ['React', 'TypeScript', 'Recharts', 'Tailwind CSS', 'PostgreSQL', 'Node.js', 'Stripe'],
+    technologies: ['React.js', 'Python/FastAPI', 'Supabase', 'Tailwind CSS', 'Ranking Datasets', 'AI Integration'],
     features: [
       {
-        icon: '📈',
-        title: 'Analytics Dashboard',
-        description: 'Real-time metrics on hiring performance and funnel analysis',
+        icon: '🤖',
+        title: 'AI-Powered Matching',
+        description: 'Machine learning scoring against student profile and preferences',
       },
       {
-        icon: '📋',
-        title: 'Job Management',
-        description: 'Create, publish, and manage job postings across multiple platforms',
+        icon: '📊',
+        title: 'Data-Driven Rankings',
+        description: 'Combines QS/THE/ARWU metrics with personal profile analysis',
       },
       {
         icon: '🎯',
-        title: 'Applicant Tracking',
-        description: 'Track candidates through stages with custom workflows',
+        title: 'Personalized Insights',
+        description: 'Tailored recommendations based on academic, financial, and geographic factors',
       },
     ],
-    tags: ['SaaS', 'Analytics', 'Product Design'],
+    tags: ['AI/ML', 'Full Stack', 'Final Year Project'],
     links: {
-      live: 'https://jobsphere-ai.com',
-      github: 'https://github.com/manahil-fatima/jobsphere',
-      caseStudy: '#',
+      github: 'https://github.com/MANAHILFATIMA72',
+    },
+    layout: 'left',
+    featured: true,
+    year: 'Present',
+    category: 'AI/ML Platform',
+  },
+  {
+    id: '2',
+    title: 'LockTalk',
+    tagline: 'Secure Real-Time Messaging Platform',
+    description:
+      'Privacy-focused messaging system with real-time group communication, authentication, admin controls, and audit logging across web and desktop clients.',
+    shortDescription: 'Encrypted real-time messaging app',
+    overview:
+      'Next.js/Node.js messaging platform with Socket.io for real-time communication. Supports both web and Electron desktop clients with reliable message delivery and scalable architecture.',
+    problemSolved:
+      'Existing messaging platforms compromise on privacy or performance. LockTalk ensures secure, real-time communication across multiple platforms.',
+    myRole:
+      'Engineered privacy-focused architecture, integrated Socket.io communication flows, built backend modules for reliable message delivery, developed web and desktop clients.',
+    image: '/projects/locktalk.jpg',
+    media: {
+      type: 'laptop',
+      placeholder: '💬',
+      description: 'Real-time messaging interface with group chat',
+    },
+    technologies: ['Next.js', 'Node.js', 'Express.js', 'Socket.io', 'MongoDB', 'Electron'],
+    features: [
+      {
+        icon: '🔒',
+        title: 'Privacy Focused',
+        description: 'End-to-end encryption for all conversations',
+      },
+      {
+        icon: '⚡',
+        title: 'Real-Time Sync',
+        description: 'Instant message delivery with Socket.io',
+      },
+      {
+        icon: '👥',
+        title: 'Group & Admin Controls',
+        description: 'Admin dashboards with audit logging and user management',
+      },
+    ],
+    tags: ['Real-time', 'Full Stack', 'Security'],
+    links: {
+      live: 'https://v0-frontendlocktalk-rho.vercel.app/',
+      github: 'https://github.com/MANAHILFATIMA72',
+    },
+    layout: 'right',
+    featured: true,
+    year: 2024,
+    category: 'Communication',
+  },
+  {
+    id: '3',
+    title: 'MemeIQ',
+    tagline: 'Social Media Meme-Sharing Application',
+    description:
+      'Mobile-first social app for image/video meme sharing. Resolved media compression bottleneck causing failed uploads on slower connections.',
+    shortDescription: 'Social meme sharing platform',
+    overview:
+      'Flutter mobile app with Node.js/Express backend. End-to-end file upload workflows using Firebase and Cloudflare R2 storage, deployed on Render for production access.',
+    problemSolved:
+      'Mobile apps often struggle with large file uploads. MemeIQ optimized the entire pipeline for reliable uploads on slow connections.',
+    myRole:
+      'Built mobile-first interface with Flutter, implemented backend file handling, integrated Firebase and Cloudflare R2, deployed and maintained production infrastructure.',
+    image: '/projects/memeiq.jpg',
+    media: {
+      type: 'mobile',
+      placeholder: '📱',
+      description: 'Mobile app with meme feed and upload interface',
+    },
+    technologies: ['Flutter', 'Node.js', 'Express.js', 'Firebase', 'Cloudflare R2', 'Render'],
+    features: [
+      {
+        icon: '📸',
+        title: 'Image & Video Upload',
+        description: 'Optimized uploads for slow connections',
+      },
+      {
+        icon: '🎬',
+        title: 'Infinite Feed',
+        description: 'Smooth-scrolling social feed with real-time updates',
+      },
+      {
+        icon: '☁️',
+        title: 'Cloud Storage',
+        description: 'Firebase and Cloudflare R2 integration for reliable storage',
+      },
+    ],
+    tags: ['Mobile', 'Social', 'Backend'],
+    links: {
+      github: 'https://github.com/MANAHILFATIMA72',
     },
     layout: 'left',
     featured: true,
     year: 2024,
-    category: 'SaaS',
+    category: 'Mobile App',
   },
   {
-    id: '5',
+    id: '4',
     title: 'Charcoal Website Clone',
     tagline: 'Premium E-Commerce Platform',
     description:
-      'A modern e-commerce experience inspired by premium shopping platforms. Features product discovery, cart management, and seamless checkout with stunning visual presentation.',
+      'Full e-commerce clone with product listings, cart flow, authentication, and admin dashboard for product and order management.',
     shortDescription: 'Premium e-commerce platform',
     overview:
-      'Built a high-performance e-commerce platform with beautiful product pages, smooth transitions, and an intuitive shopping experience. Focus on conversion optimization and user delight.',
+      'Complete frontend-to-backend shopping workflow using Node.js/Express and MongoDB. Dynamic EJS views connected to Express routes and MongoDB collections.',
     problemSolved:
-      'E-commerce sites often struggle with poor user experience and slow performance. This platform prioritizes visual appeal, responsive design, and conversion optimization.',
+      'E-commerce sites struggle with poor UX and performance. This platform prioritizes visual appeal, responsive design, and conversion optimization.',
     myRole:
-      'Designed the entire user experience, built the product pages, implemented shopping cart, and optimized for mobile. Achieved 90+ Lighthouse scores.',
+      'Developed full-stack implementation, connected EJS views to backend routes, designed product pages, implemented cart and checkout flows, built admin dashboard.',
     image: '/projects/charcoal.jpg',
     media: {
       type: 'video',
       placeholder: '🛍️',
-      description: 'Product showcase with shopping cart and checkout flow',
+      description: 'E-commerce product showcase with shopping workflow',
     },
     videoSrc: '/media/videos/Charcoal%20video.mp4',
-    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Stripe', 'Shopify'],
+    technologies: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'EJS'],
     features: [
       {
-        icon: '🎨',
-        title: 'Product Pages',
-        description: 'Stunning product presentations with image galleries and details',
+        icon: '🛍️',
+        title: 'Product Listings',
+        description: 'Dynamic product pages with detailed information',
       },
       {
         icon: '🛒',
-        title: 'Smart Cart',
-        description: 'Persistent cart with real-time pricing and inventory sync',
+        title: 'Shopping Cart',
+        description: 'Persistent cart with real-time pricing',
       },
       {
-        icon: '💳',
-        title: 'Smooth Checkout',
-        description: 'One-page checkout with multiple payment methods',
+        icon: '📋',
+        title: 'Admin Dashboard',
+        description: 'Manage products, orders, and inventory',
       },
     ],
-    tags: ['E-Commerce', 'Frontend', 'UX Design'],
+    tags: ['E-Commerce', 'Full Stack', 'Backend'],
     links: {
-      live: 'https://charcoal-shop.com',
-      github: 'https://github.com/manahil-fatima/charcoal',
-      caseStudy: '#',
+      github: 'https://github.com/MANAHILFATIMA72',
     },
     layout: 'right',
     featured: true,
@@ -99,338 +188,187 @@ export const featuredProjects: Project[] = [
     category: 'E-Commerce',
   },
   {
-    id: '2',
-    title: 'MemeIQ',
-    tagline: 'AI University Recommendation Platform',
+    id: '5',
+    title: 'JobSphere',
+    tagline: 'Scalable Job Portal',
     description:
-      'An intelligent university recommendation system that uses machine learning to match students with their ideal universities based on academic profile, interests, and career goals.',
-    shortDescription: 'AI-powered university matching platform',
+      'Job portal supporting secure login/signup, interactive dashboards, and job listing management. Supported 500+ user registrations in first month.',
+    shortDescription: 'Job portal platform',
     overview:
-      'UniMatch revolutionizes the college search process by leveraging advanced AI algorithms to provide personalized university recommendations. The platform analyzes student profiles, preferences, and historical data to surface the best matches, significantly reducing research time.',
+      'Group project implementing scalable authentication and dashboard workflows. Designed for high user load with structured backend architecture.',
     problemSolved:
-      'Students spend hours researching universities without clear guidance. UniMatch eliminates decision paralysis by providing data-driven recommendations tailored to each student\'s unique profile.',
+      'Job portals need scalable infrastructure to handle growth. JobSphere provides authentication, dashboards, and job management at scale.',
     myRole:
-      'Led the full-stack development and UI/UX design. Architected the recommendation engine, designed the dashboard interface, and implemented real-time preference filtering.',
-    image: '/projects/unimatch.jpg',
+      'Contributed to architecture design, implemented authentication flows, built scalable dashboard infrastructure supporting 500+ concurrent users.',
+    image: '/projects/jobsphere.jpg',
     media: {
       type: 'desktop',
-      placeholder: '💻',
-      description: 'AI-powered matching dashboard',
+      placeholder: '💼',
+      description: 'Job portal dashboard and listings',
     },
-    technologies: ['React', 'Next.js', 'TypeScript', 'TensorFlow.js', 'Tailwind CSS', 'PostgreSQL', 'Framer Motion'],
+    technologies: ['Node.js', 'Express.js', 'MongoDB', 'Authentication'],
     features: [
       {
-        icon: '🤖',
-        title: 'AI Matching Algorithm',
-        description: 'Machine learning-powered recommendations based on 50+ data points',
+        icon: '🔐',
+        title: 'Secure Authentication',
+        description: 'Login/signup with secure session management',
       },
       {
         icon: '📊',
-        title: 'Interactive Dashboard',
-        description: 'Real-time data visualization and filtering of university matches',
+        title: 'Interactive Dashboards',
+        description: 'Real-time job listings and user profiles',
       },
       {
-        icon: '🎯',
-        title: 'Personalized Insights',
-        description: 'Detailed analysis of match compatibility and success rates',
+        icon: '📈',
+        title: 'Scalable Architecture',
+        description: 'Handles 500+ user registrations efficiently',
       },
     ],
-    tags: ['AI/ML', 'Full Stack', 'Product Design'],
+    tags: ['Job Portal', 'Backend', 'Scalability'],
     links: {
-      live: 'https://unimatch-ai.com',
-      github: 'https://github.com/manahil-fatima/unimatch',
-      caseStudy: '#',
+      github: 'https://github.com/MANAHILFATIMA72',
     },
     layout: 'left',
     featured: true,
-    year: 'Present',
-    category: 'AI/ML Platform',
-  },
-  {
-    id: '2',
-    title: 'MemeIQ',
-    tagline: 'Social Media Platform for Meme Creators',
-    description:
-      'A vibrant social platform where meme creators can share content, engage with communities, and monetize their creative work through real-time interactions and exclusive features.',
-    shortDescription: 'Social meme creation platform',
-    overview:
-      'MemeIQ is a full-featured social platform designed specifically for meme creators and enthusiasts. With an intuitive mobile-first interface, real-time feeds, interactive comments, and video support, it\'s the home for viral creativity.',
-    problemSolved:
-      'Existing social platforms lack features tailored to meme creators. MemeIQ provides specialized tools, community features, and monetization options built from the ground up for creative expression.',
-    myRole:
-      'Designed and developed the iOS and Android experience. Built the real-time feed system, implemented video processing pipeline, and created the comment system with rich interactions.',
-    image: '/projects/memeiq.jpg',
-    media: {
-      type: 'mobile',
-      placeholder: '📱',
-      description: 'Premium iPhone mockup with feed, upload, and profile screens',
-    },
-    technologies: ['React Native', 'TypeScript', 'Firebase', 'GraphQL', 'Figma', 'Redux', 'FFmpeg'],
-    features: [
-      {
-        icon: '📸',
-        title: 'Infinite Feed',
-        description: 'Smooth-scrolling feed with real-time updates and personalized content',
-      },
-      {
-        icon: '🎬',
-        title: 'Video Support',
-        description: 'Create and share videos with automatic compression and optimization',
-      },
-      {
-        icon: '💬',
-        title: 'Rich Comments',
-        description: 'Threaded comments with reactions, replies, and live notifications',
-      },
-    ],
-    tags: ['Mobile', 'Social', 'Real-time'],
-    links: {
-      live: 'https://memeiq-social.com',
-      github: 'https://github.com/manahil-fatima/memeiq',
-      caseStudy: '#',
-    },
-    layout: 'right',
-    featured: true,
-    year: 2025,
-    category: 'Social Platform',
-  },
-  {
-    id: '8',
-    title: 'Typing Arena',
-    tagline: 'Competitive Typing Platform',
-    description:
-      'A competitive typing game and dashboard where users compete in real-time typing races, track statistics, and climb leaderboards. Built with real-time multiplayer capabilities.',
-    shortDescription: 'Typing competition platform',
-    overview:
-      'Typing Arena makes speed typing fun and competitive. Race against others in real-time, track your progress with detailed analytics, and climb global leaderboards.',
-    problemSolved:
-      'Typing practice tools are often boring. Typing Arena gamifies the experience with real-time competition, engaging UI, and meaningful progression tracking.',
-    myRole:
-      'Built the real-time multiplayer system using WebSockets, designed the competitive interface, created the analytics dashboard, and implemented the leaderboard system.',
-    image: '/projects/typing-arena.jpg',
-    media: {
-      type: 'desktop',
-      placeholder: '⌨️',
-      description: 'Typing dashboard with real-time competition and statistics',
-    },
-    technologies: ['React', 'TypeScript', 'WebSocket', 'Recharts', 'Node.js', 'Redis', 'PostgreSQL', 'Tailwind CSS'],
-    features: [
-      {
-        icon: '🏁',
-        title: 'Real-Time Races',
-        description: 'Compete against players worldwide in real-time typing races',
-      },
-      {
-        icon: '📊',
-        title: 'Stats Dashboard',
-        description: 'Detailed analytics on WPM, accuracy, and improvement over time',
-      },
-      {
-        icon: '🏆',
-        title: 'Leaderboards',
-        description: 'Global rankings and seasonal competitions with rewards',
-      },
-    ],
-    tags: ['Competitive Gaming', 'Real-time', 'Analytics'],
-    links: {
-      live: 'https://typingarena-competitive.com',
-      github: 'https://github.com/manahil-fatima/typing-arena',
-      caseStudy: '#',
-    },
-    layout: 'left',
-    featured: true,
-    year: 2025,
-    category: 'Gaming',
-  },
-  {
-    id: '3',
-    title: 'LockTalk',
-    tagline: 'End-to-End Encrypted Messaging Platform',
-    description:
-      'A secure, real-time messaging application with end-to-end encryption, ensuring private conversations between users. Built with modern web technologies for speed and reliability.',
-    shortDescription: 'Encrypted messaging platform',
-    overview:
-      'LockTalk combines military-grade encryption with a beautiful, intuitive interface for secure communication. Real-time message delivery, read receipts, and typing indicators provide a seamless chat experience while maintaining privacy.',
-    problemSolved:
-      'Users need a messaging platform that doesn\'t compromise on privacy. LockTalk ensures all conversations are encrypted end-to-end while maintaining the responsiveness users expect.',
-    myRole:
-      'Architected the encryption system, built the real-time messaging infrastructure, and designed the chat interface. Implemented WebSocket-based communication with automatic reconnection handling.',
-    image: '/projects/locktalk.jpg',
-    media: {
-      type: 'laptop',
-      placeholder: '💬',
-      description: 'Browser-based messaging interface with real-time chat',
-    },
-    technologies: ['React', 'Next.js', 'TypeScript', 'WebSocket', 'TweetNaCl.js', 'Node.js', 'PostgreSQL'],
-    features: [
-      {
-        icon: '🔒',
-        title: 'E2E Encryption',
-        description: 'Military-grade encryption using NaCl cryptography',
-      },
-      {
-        icon: '⚡',
-        title: 'Real-time Chat',
-        description: 'Instant message delivery with WebSocket support',
-      },
-      {
-        icon: '👥',
-        title: 'Group Chats',
-        description: 'Create group conversations with end-to-end encryption for all members',
-      },
-    ],
-    tags: ['Security', 'Real-time', 'Full Stack'],
-    links: {
-      live: 'https://locktalk-secure.com',
-      github: 'https://github.com/manahil-fatima/locktalk',
-      caseStudy: '#',
-    },
-    layout: 'left',
-    featured: true,
-    year: 2025,
-    category: 'Communication',
+    year: 2024,
+    category: 'SaaS',
   },
   {
     id: '6',
-    title: 'Forest Relic Hunt',
-    tagline: 'Mobile Adventure Game',
-    description:
-      'An engaging mobile game where players explore enchanted forests, solve puzzles, and collect ancient relics. Built with modern game development practices for smooth performance.',
-    shortDescription: 'Adventure mobile game',
-    overview:
-      'Forest Relic Hunt combines beautiful 2D graphics, engaging gameplay, and progression systems to create an addictive gaming experience. Perfect for both casual and dedicated players.',
-    problemSolved:
-      'Creating engaging mobile games requires balancing performance, beautiful visuals, and smooth gameplay. Forest Relic Hunt achieves all three.',
-    myRole:
-      'Designed game mechanics and progression systems. Built the game engine using React Native, implemented graphics pipeline, and created the backend player progression system.',
-    image: '/projects/forest-relic.jpg',
-    media: {
-      type: 'mobile',
-      placeholder: '🎮',
-      description: 'Android game preview with gameplay screens and UI',
-    },
-    technologies: ['React Native', 'TypeScript', 'Expo', 'Firebase', 'Pixel Art', 'Node.js', 'MongoDB'],
-    features: [
-      {
-        icon: '🌳',
-        title: 'Rich World',
-        description: 'Multiple forest levels with unique challenges and aesthetics',
-      },
-      {
-        icon: '🧩',
-        title: 'Puzzle System',
-        description: 'Challenging environmental puzzles that unlock new areas',
-      },
-      {
-        icon: '🏆',
-        title: 'Progression',
-        description: 'Unlock relics, achievements, and power-ups as you play',
-      },
-    ],
-    tags: ['Gaming', 'Mobile', 'Game Dev'],
-    links: {
-      live: 'https://play.google.com/store/apps/details?id=com.manahil.forestrelichunt',
-      github: 'https://github.com/manahil-fatima/forest-relic-hunt',
-    },
-    layout: 'right',
-    featured: true,
-    year: 2026,
-    category: 'Gaming',
-  },
-  {
-    id: '7',
     title: 'TalentBridge',
-    tagline: 'Talent Connection Platform',
+    tagline: 'Recruitment Workflow Automation',
     description:
-      'A workflow visualization platform connecting talent seekers with qualified professionals. Uses intelligent matching algorithms and process visualization to streamline connections.',
-    shortDescription: 'Talent matching platform',
+      'Automated end-to-end recruitment workflow covering job requests, candidate screening, interviews, and hiring approvals using BPMN.',
+    shortDescription: 'Recruitment automation platform',
     overview:
-      'TalentBridge simplifies talent discovery through intuitive workflow diagrams, profile visualization, and smart matching. Organizations can see the entire process and make informed decisions.',
+      'Process automation platform using Camunda 7.1 BPMN. Visualizes and automates complex recruitment workflows for enterprises.',
     problemSolved:
-      'Connecting talent with opportunities is complex. TalentBridge visualizes the entire process, making it easy to understand connections and opportunities.',
+      'Manual recruitment workflows are inefficient and error-prone. TalentBridge automates the entire process with visual workflow design.',
     myRole:
-      'Designed the workflow visualization system, built interactive diagrams using D3.js, and created the matching algorithm integration.',
+      'Designed BPMN workflows for recruitment process, implemented automation logic, created workflow visualizations.',
     image: '/projects/talentbridge.jpg',
     media: {
       type: 'diagram',
       placeholder: '🔀',
-      description: 'Workflow process diagram with connection visualization',
+      description: 'BPMN workflow diagram for recruitment process',
     },
-    technologies: ['React', 'TypeScript', 'D3.js', 'Tailwind CSS', 'Node.js', 'GraphQL', 'PostgreSQL'],
+    technologies: ['Camunda 7.1', 'BPMN', 'Workflow Automation'],
     features: [
       {
-        icon: '🔗',
-        title: 'Connection Mapping',
-        description: 'Visual representation of talent-to-opportunity connections',
+        icon: '📋',
+        title: 'Job Request Management',
+        description: 'Automated job request routing and approval',
       },
       {
         icon: '🎯',
-        title: 'Smart Matching',
-        description: 'AI-powered algorithm suggests best-fit matches',
+        title: 'Candidate Screening',
+        description: 'Workflow-based candidate evaluation',
       },
       {
-        icon: '📊',
-        title: 'Analytics',
-        description: 'Track matching success rates and engagement metrics',
+        icon: '✅',
+        title: 'Hiring Approvals',
+        description: 'Multi-stage approval workflows',
       },
     ],
-    tags: ['Visualization', 'AI/ML', 'Enterprise'],
+    tags: ['Automation', 'BPMN', 'Workflow'],
     links: {
-      live: 'https://talentbridge-connect.com',
-      github: 'https://github.com/manahil-fatima/talentbridge',
-      caseStudy: '#',
+      github: 'https://github.com/MANAHILFATIMA72',
     },
-    layout: 'left',
+    layout: 'right',
     featured: true,
-    year: 2026,
-    category: 'SaaS',
+    year: 2024,
+    category: 'Automation',
   },
   {
-    id: '1',
-    title: 'UniMatch',
-    tagline: 'AI University Recommendation Platform',
+    id: '7',
+    title: 'Forest Relic Hunt',
+    tagline: '3D Adventure Game',
     description:
-      'An intelligent university recommendation system that uses machine learning to match students with their ideal universities based on academic profile, interests, and career goals.',
-    shortDescription: 'AI-powered university matching platform',
+      '3D game built with Unity featuring exploration, combat, collectibles, and level progression mechanics. Deployed as playable Android APK.',
+    shortDescription: '3D adventure game for mobile',
     overview:
-      'UniMatch revolutionizes the college search process by leveraging advanced AI algorithms to provide personalized university recommendations. The platform analyzes student profiles, preferences, and historical data to surface the best matches, significantly reducing research time.',
+      'Game development project using Unity 2022 and C#. Built complete game loop with exploration, combat systems, collectibles, and progression mechanics.',
     problemSolved:
-      'Students spend hours researching universities without clear guidance. UniMatch eliminates decision paralysis by providing data-driven recommendations tailored to each student\'s unique profile.',
+      'Mobile games need engaging mechanics and smooth performance. Forest Relic Hunt delivers compelling gameplay across devices.',
     myRole:
-      'Led the full-stack development and UI/UX design. Architected the recommendation engine, designed the dashboard interface, and implemented real-time preference filtering.',
-    image: '/projects/unimatch.jpg',
+      'Designed game mechanics and levels, implemented combat and collectible systems, built progression tracking, optimized for Android performance.',
+    image: '/projects/forest-relic.jpg',
     media: {
-      type: 'desktop',
-      placeholder: '💻',
-      description: 'AI-powered matching dashboard',
+      type: 'mobile',
+      placeholder: '🎮',
+      description: 'Android game with 3D exploration and combat',
     },
-    technologies: ['React', 'Next.js', 'TypeScript', 'TensorFlow.js', 'Tailwind CSS', 'PostgreSQL', 'Framer Motion'],
+    technologies: ['Unity 2022', 'C#', 'Android APK'],
     features: [
       {
-        icon: '🤖',
-        title: 'AI Matching Algorithm',
-        description: 'Machine learning-powered recommendations based on 50+ data points',
+        icon: '🌳',
+        title: 'Exploration',
+        description: '3D environments with interactive elements',
       },
       {
-        icon: '📊',
-        title: 'Interactive Dashboard',
-        description: 'Real-time data visualization and filtering of university matches',
+        icon: '⚔️',
+        title: 'Combat System',
+        description: 'Real-time combat mechanics with enemy AI',
       },
       {
-        icon: '🎯',
-        title: 'Personalized Insights',
-        description: 'Detailed analysis of match compatibility and success rates',
+        icon: '🏆',
+        title: 'Progression',
+        description: 'Collectibles and level advancement system',
       },
     ],
-    tags: ['AI/ML', 'Full Stack', 'Product Design'],
+    tags: ['Game Dev', 'Unity', 'Mobile Game'],
     links: {
-      live: 'https://unimatch-ai.com',
-      github: 'https://github.com/manahil-fatima/unimatch',
-      caseStudy: '#',
+      github: 'https://github.com/MANAHILFATIMA72',
     },
     layout: 'left',
     featured: true,
-    year: 'Present',
-    category: 'AI/ML Platform',
+    year: 2024,
+    category: 'Gaming',
+  },
+  {
+    id: '8',
+    title: 'Typing Arena',
+    tagline: 'Typing Competition Platform',
+    description:
+      'Competitive typing game built during Coderush 25 Web Hackathon. Handled user system, analytics dashboard, Google OAuth, and dashboard backend logic.',
+    shortDescription: 'Competitive typing game',
+    overview:
+      'Hackathon project with real-time typing competitions and analytics. Built user authentication with Google OAuth, MongoDB schemas, and analytics dashboard.',
+    problemSolved:
+      'Typing practice tools lack engagement. Typing Arena gamifies the experience with real-time competition and meaningful analytics.',
+    myRole:
+      'Implemented Google OAuth authentication, designed MongoDB schemas, built analytics dashboard backend, created UI under time constraints.',
+    image: '/projects/typing-arena.jpg',
+    media: {
+      type: 'desktop',
+      placeholder: '⌨️',
+      description: 'Typing competition dashboard with analytics',
+    },
+    technologies: ['React', 'MongoDB', 'Google OAuth', 'Analytics'],
+    features: [
+      {
+        icon: '🏁',
+        title: 'Typing Races',
+        description: 'Real-time competitive typing matches',
+      },
+      {
+        icon: '📊',
+        title: 'Analytics Dashboard',
+        description: 'Detailed performance tracking and statistics',
+      },
+      {
+        icon: '🔐',
+        title: 'Google OAuth',
+        description: 'Secure user authentication and management',
+      },
+    ],
+    tags: ['Hackathon', 'Real-time', 'Analytics'],
+    links: {
+      github: 'https://github.com/MANAHILFATIMA72',
+    },
+    layout: 'right',
+    featured: true,
+    year: 2025,
+    category: 'Web App',
   },
 ]
