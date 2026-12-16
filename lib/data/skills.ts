@@ -5,35 +5,35 @@ export interface SkillCategory {
 
 export const skillsCategories: SkillCategory[] = [
   {
-    category: 'Programming Languages',
-    skills: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++', 'Dart', 'SQL'],
+    category: 'Game Development',
+    skills: ['Unity 6 / 2022', 'C#', 'DOTween', 'Shader integration', 'NavMesh AI', 'Animator & Mixamo', 'Ad SDKs & IAP', 'Android builds'],
   },
   {
     category: 'Frontend',
-    skills: ['React', 'Next.js', 'Vue.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Framer Motion', 'Redux'],
+    skills: ['React.js', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'EJS'],
   },
   {
     category: 'Backend',
-    skills: ['Node.js', 'Express', 'Firebase', 'MongoDB', 'PostgreSQL', 'REST APIs', 'GraphQL'],
+    skills: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'Socket.io', 'Google OAuth'],
   },
   {
-    category: 'Mobile',
-    skills: ['Flutter', 'React Native', 'iOS', 'Android', 'Cross-platform'],
+    category: 'Mobile & Desktop',
+    skills: ['Flutter', 'Dart', 'React Native', 'Electron'],
   },
   {
-    category: 'Databases',
-    skills: ['MongoDB', 'PostgreSQL', 'Firebase', 'Supabase', 'Redis', 'MySQL'],
+    category: 'Data & Cloud',
+    skills: ['MongoDB', 'Supabase', 'Firebase', 'Cloudflare R2', 'Render', 'Railway', 'Koyeb'],
   },
   {
-    category: 'Cloud & DevOps',
-    skills: ['Vercel', 'Netlify', 'AWS', 'Google Cloud', 'Docker', 'GitHub Actions', 'CI/CD'],
+    category: 'Languages',
+    skills: ['JavaScript', 'Python', 'C#', 'Java', 'Dart', 'C'],
   },
   {
-    category: 'Tools & Platforms',
-    skills: ['Git', 'GitHub', 'VS Code', 'Figma', 'Postman', 'Terminal', 'Linux', 'Mac'],
+    category: 'Tools & Practices',
+    skills: ['Git & GitHub', 'Docker', 'Jira', 'Visual Studio', 'Agile/Scrum', 'Code reviews', 'JUnit'],
   },
   {
-    category: 'AI & ML',
-    skills: ['Machine Learning', 'Deep Learning', 'TensorFlow', 'PyTorch', 'NLP', 'Computer Vision'],
+    category: 'AI Tools',
+    skills: ['Cursor', 'GitHub Copilot', 'Claude API', 'Gemini API'],
   },
 ]

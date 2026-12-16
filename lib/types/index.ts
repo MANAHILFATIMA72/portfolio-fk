@@ -1,82 +1,69 @@
 /**
  * Portfolio TypeScript Types
- * Scalable type definitions for all portfolio data
  */
-
-export interface Profile {
-  name: string
-  title: string
-  subtitle: string
-  bio: string
-  email: string
-  location: string
-  social: SocialLink[]
-  image?: string
-}
 
 export interface SocialLink {
   label: string
   url: string
-  icon: string
+  icon: 'github' | 'linkedin' | 'mail' | 'whatsapp'
 }
 
-export interface ProjectFeature {
-  icon: string
+export interface ResumeFile {
+  label: string
+  url: string
+}
+
+export interface Profile {
+  name: string
   title: string
-  description: string
-}
-
-export interface ProjectMedia {
-  type: 'mobile' | 'laptop' | 'desktop' | 'tablet' | 'image' | 'video' | 'gallery' | 'diagram'
-  placeholder: string
-  description?: string
-}
-
-export interface Project {
-  id: string
-  title: string
-  tagline: string
-  description: string
-  shortDescription: string
-  overview: string
-  problemSolved: string
-  myRole: string
-  image: string
-  media: ProjectMedia
-  technologies: string[]
-  features: ProjectFeature[]
-  tags: string[]
-  links: {
-    live?: string
-    github?: string
-    caseStudy?: string
-  }
-  layout: 'left' | 'right' | 'full'
-  featured: boolean
-  year: number
-  category: string
+  bio: string
+  email: string
+  phone: string
+  whatsapp: string
+  location: string
+  github: string
+  linkedin: string
+  resumes: ResumeFile[]
+  social: SocialLink[]
+  highlights: { value: string; label: string }[]
 }
 
 export interface ExperienceEntry {
   id: string
   role: string
   company: string
-  description: string
-  startDate: string
-  endDate?: string
-  current: boolean
-  location?: string
-  tags: string[]
-  companyUrl?: string
+  product?: string
+  period: string
+  location: string
+  summary: string
+  highlights: string[]
+  tech: string[]
+  link?: { label: string; url: string }
 }
 
-export interface Skill {
-  category: string
-  items: string[]
-}
+export type ProjectCategory = 'game' | 'web' | 'mobile'
 
-export interface SectionContent {
+export interface Project {
+  id: string
   title: string
-  subtitle?: string
-  description?: string
+  tagline: string
+  category: ProjectCategory
+  role: string
+  year?: string
+  /** Emoji shown on the card cover when there is no image or video */
+  icon: string
+  highlights: string[]
+  tech: string[]
+  links: {
+    live?: string
+    playStore?: string
+    github?: string
+  }
+  /** Optional cover media, served from /public */
+  media?: {
+    image?: string
+    video?: string
+  }
+  /** Shows a "Shipped" badge for released work */
+  shipped?: boolean
 }

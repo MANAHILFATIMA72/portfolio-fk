@@ -1,226 +1,140 @@
 'use client'
 
-import { Container } from '@/components/common/container'
-import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { Container } from '@/components/common/container'
+import { socialIcon, DownloadIcon, ArrowUpRightIcon } from '@/components/common/brand-icons'
 import { profileData } from '@/lib/data/profile'
+import { experienceData } from '@/lib/data/profile'
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 16 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' as const } },
+}
 
 export function HeroSection() {
-  const roles = ['Software Engineering Student', 'Full-Stack Developer', 'Mobile Developer', 'AI Enthusiast']
-
-  const codeSnippets = [
-    {
-      id: 1,
-      code: 'const buildGreatProducts = () => {',
-      delay: 0,
-      yOffset: 0,
-    },
-    {
-      id: 2,
-      code: 'return <passion + expertise />',
-      delay: 0.2,
-      yOffset: 1,
-    },
-    {
-      id: 3,
-      code: '}',
-      delay: 0.4,
-      yOffset: 2,
-    },
-    {
-      id: 4,
-      code: 'async function solveProblems() {}',
-      delay: 0.1,
-      yOffset: 3,
-    },
-  ]
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
-    },
-  }
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.8, ease: 'easeOut' },
-    },
-  }
+  const [primaryCv, secondaryCv] = profileData.resumes
+  const job = experienceData[0]
 
   return (
-    <section id="hero" className="relative min-h-[85vh] flex items-center overflow-hidden pt-20 md:pt-0">
-      {/* Premium Aurora Background */}
-      <div className="absolute inset-0 overflow-hidden">
-        {/* Aurora gradients */}
-        <div className="absolute top-0 -left-1/4 w-96 h-96 bg-blue-600/15 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute top-1/3 -right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
-        <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-purple-600/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }} />
-        
-        {/* Subtle grid texture */}
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.02)_1px,transparent_1px)] bg-[size:50px_50px]" />
+    <section id="hero" className="relative overflow-hidden pt-16 pb-20 md:pt-24 md:pb-28">
+      {/* Soft background glow */}
+      <div className="pointer-events-none absolute inset-0 -z-0">
+        <div className="absolute -top-24 left-0 h-80 w-80 rounded-full bg-blue-600/15 blur-3xl" />
+        <div className="absolute top-1/3 right-0 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
       </div>
 
       <Container>
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-[75vh]">
-          {/* Left Content */}
+        <div className="relative grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
+          {/* Left: intro */}
           <motion.div
-            className="space-y-8"
-            variants={containerVariants}
             initial="hidden"
             animate="visible"
+            variants={{ visible: { transition: { staggerChildren: 0.08 } } }}
           >
-            {/* Name */}
-            <motion.div variants={itemVariants} className="space-y-3">
-              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-tight">
-                <span className="bg-gradient-to-br from-white via-blue-100 to-white bg-clip-text text-transparent">
-                  Manahil Fatima
-                </span>
-              </h1>
-            </motion.div>
-
-            {/* Roles */}
-            <motion.div variants={itemVariants} className="space-y-2.5 pt-4">
-              {roles.map((role, idx) => (
-                <motion.div key={idx} whileHover={{ x: 4 }} className="text-base md:text-lg text-gray-300 font-medium flex items-center gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                  {role}
-                </motion.div>
-              ))}
-            </motion.div>
-
-            {/* Introduction */}
             <motion.p
-              variants={itemVariants}
-              className="text-lg md:text-xl text-gray-400 leading-relaxed max-w-lg"
+              variants={fadeUp}
+              className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300"
             >
-              I build real software products that solve practical problems. Focused on creating scalable, user-centric solutions that matter. Currently learning new technologies and contributing to open source.
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              Open to roles and internships
             </motion.p>
 
-            {/* Primary Buttons */}
-            <motion.div
-              variants={itemVariants}
-              className="flex flex-col sm:flex-row gap-4 pt-8"
+            <motion.h1
+              variants={fadeUp}
+              className="mt-5 text-5xl font-bold tracking-tight text-white md:text-6xl lg:text-7xl"
             >
-              <motion.div whileHover={{ y: -3 }} whileTap={{ y: 0 }}>
-                <Link
-                  href="#projects"
-                  className="px-8 py-4 rounded-lg bg-gradient-to-r from-white to-gray-100 text-black font-semibold shadow-lg hover:shadow-xl transition-all duration-300 inline-block text-center"
-                >
-                  View Projects
-                </Link>
-              </motion.div>
-              <motion.div whileHover={{ y: -3 }} whileTap={{ y: 0 }}>
-                <a
-                  href={profileData.resume}
-                  download
-                  className="px-8 py-4 rounded-lg glass border border-white/30 text-white font-semibold hover:border-white/50 transition-all duration-300 inline-block text-center"
-                >
-                  Download Resume
-                </a>
-              </motion.div>
+              {profileData.name}
+            </motion.h1>
+
+            <motion.p variants={fadeUp} className="mt-4 text-lg font-medium text-blue-300 md:text-xl">
+              {profileData.title}
+            </motion.p>
+
+            <motion.p variants={fadeUp} className="mt-5 max-w-xl text-base leading-relaxed text-gray-400 md:text-lg">
+              {profileData.bio}
+            </motion.p>
+
+            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
+              <a
+                href="#projects"
+                className="inline-flex items-center rounded-lg bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-gray-200"
+              >
+                View Projects
+              </a>
+              <a
+                href={primaryCv.url}
+                download
+                className="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/40 hover:bg-white/10"
+              >
+                <DownloadIcon className="h-4 w-4" />
+                {primaryCv.label}
+              </a>
+              <a
+                href={secondaryCv.url}
+                download
+                className="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/40 hover:bg-white/10"
+              >
+                <DownloadIcon className="h-4 w-4" />
+                {secondaryCv.label}
+              </a>
             </motion.div>
 
-            {/* Secondary Links */}
-            <motion.div
-              variants={itemVariants}
-              className="flex items-center gap-6 pt-8 flex-wrap"
-            >
-              {profileData.social.map((social) => (
-                <motion.a
-                  key={social.label}
-                  href={social.url}
-                  target={social.url.startsWith('http') ? '_blank' : undefined}
-                  rel={social.url.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  download={social.label === 'Resume'}
-                  whileHover={{ scale: 1.15, y: -3 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="text-gray-400 hover:text-white transition-colors font-medium text-sm"
-                >
-                  {social.label}
-                </motion.a>
-              ))}
+            <motion.div variants={fadeUp} className="mt-8 flex items-center gap-3">
+              {profileData.social.map((s) => {
+                const Icon = socialIcon[s.icon]
+                const external = s.url.startsWith('http')
+                return (
+                  <a
+                    key={s.label}
+                    href={s.url}
+                    target={external ? '_blank' : undefined}
+                    rel={external ? 'noopener noreferrer' : undefined}
+                    aria-label={s.label}
+                    title={s.label}
+                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gray-400 transition hover:border-blue-500/50 hover:text-white"
+                  >
+                    <Icon className="h-5 w-5" />
+                  </a>
+                )
+              })}
+              <span className="ml-2 text-sm text-gray-500">{profileData.location}</span>
             </motion.div>
           </motion.div>
 
-          {/* Right Side - Interactive Developer Elements */}
-          <div className="hidden lg:flex relative h-full min-h-[600px] items-center justify-center">
-            {/* Central Container for Code Snippets */}
-            <div className="relative w-full max-w-md px-8">
-              {/* Code snippets - grouped vertically in center */}
-              <div className="space-y-2">
-                {codeSnippets.map((snippet) => (
-                  <motion.div
-                    key={snippet.id}
-                    initial={{ opacity: 0, x: 50 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: snippet.delay + 0.3, duration: 0.8 }}
-                  >
-                    <div className="px-4 py-2.5 rounded-lg bg-slate-900/50 border border-blue-500/50 backdrop-blur-sm">
-                      <code className="font-mono text-sm text-cyan-300">{snippet.code}</code>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-
-              {/* Glow effect around code */}
-              <div className="absolute -inset-8 rounded-2xl bg-gradient-to-r from-blue-500/20 to-cyan-500/20 blur-2xl -z-10" />
-
-              {/* Tech badges around code */}
-              <motion.div
-                className="absolute -top-12 left-1/2 -translate-x-1/2"
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
+          {/* Right: highlight card */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.3 }}
+            className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm md:p-8"
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">Latest role</p>
+            <p className="mt-3 text-lg font-semibold text-white">{job.role}</p>
+            <p className="text-sm text-gray-400">
+              {job.company} · {job.period}
+            </p>
+            {job.link && (
+              <a
+                href={job.link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-blue-300 hover:text-blue-200"
               >
-                <div className="px-5 py-1.5 rounded-full bg-slate-900/60 border border-blue-500/40 text-xs font-medium text-blue-300 whitespace-nowrap backdrop-blur-sm">
-                  React • TypeScript • Next.js
-                </div>
-              </motion.div>
+                {job.link.label}
+                <ArrowUpRightIcon className="h-4 w-4" />
+              </a>
+            )}
 
-              {/* Secondary tech badge */}
-              <motion.div
-                className="absolute -bottom-10 left-1/2 -translate-x-1/2"
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3, repeat: Infinity, delay: 0.3 }}
-              >
-                <div className="px-5 py-1.5 rounded-full bg-slate-900/60 border border-cyan-500/40 text-xs font-medium text-cyan-300 whitespace-nowrap backdrop-blur-sm">
-                  AI • Mobile • Full-Stack
+            <div className="mt-6 grid grid-cols-3 gap-4 border-t border-white/10 pt-6">
+              {profileData.highlights.map((h) => (
+                <div key={h.label}>
+                  <p className="text-2xl font-bold text-white md:text-3xl">{h.value}</p>
+                  <p className="mt-1 text-xs leading-snug text-gray-400">{h.label}</p>
                 </div>
-              </motion.div>
+              ))}
             </div>
-          </div>
+          </motion.div>
         </div>
-
-        {/* Scroll Indicator */}
-        <motion.div
-          animate={{ y: [0, 12, 0] }}
-          transition={{ repeat: Infinity, duration: 2, ease: 'easeInOut' }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
-        >
-          <div className="flex flex-col items-center gap-2">
-            <p className="text-xs text-gray-500 uppercase tracking-widest">Scroll to explore</p>
-            <svg
-              className="w-5 h-5 text-white/40"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M19 14l-7 7m0 0l-7-7m7 7V3"
-              />
-            </svg>
-          </div>
-        </motion.div>
       </Container>
     </section>
   )

@@ -1,65 +1,36 @@
 'use client'
 
 import { Container } from '@/components/common/container'
-import { FadeIn, StaggerContainer, StaggerItem } from '@/components/motion'
+import { SectionHeader, sectionClass } from '@/components/common/section-header'
+import { FadeIn } from '@/components/motion'
 import { aboutData } from '@/lib/data/about'
-import { motion } from 'framer-motion'
 
 export function AboutSection() {
   return (
-    <section id="about" className="relative py-16 md:py-24 overflow-hidden">
+    <section id="about" className={sectionClass}>
       <Container>
-        {/* Section Header */}
-        <FadeIn direction="up">
-          <div className="space-y-3 mb-12">
-            <div className="flex items-center gap-3">
-              <div className="w-2 h-8 rounded-full bg-gradient-to-b from-blue-500 to-cyan-500" />
-              <p className="text-xs font-bold text-blue-400 uppercase tracking-widest">About</p>
-            </div>
-            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Who I Am</h2>
-          </div>
-        </FadeIn>
+        <SectionHeader eyebrow="About" title="Who I am" />
 
-        {/* Introduction */}
-        <FadeIn direction="up" delay={0.1}>
-          <p className="text-xl md:text-2xl text-gray-200 leading-relaxed max-w-4xl font-light">
-            {aboutData.intro}
-          </p>
-        </FadeIn>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
+          <FadeIn className="space-y-5">
+            <p className="text-lg leading-relaxed text-gray-200 md:text-xl">{aboutData.intro}</p>
+            <p className="leading-relaxed text-gray-400">{aboutData.summary}</p>
+            <p className="leading-relaxed text-gray-400">{aboutData.openTo}</p>
+          </FadeIn>
 
-        {/* Summary */}
-        <FadeIn direction="up" delay={0.2}>
-          <p className="text-lg text-gray-400 leading-relaxed max-w-4xl mt-4">
-            {aboutData.summary}
-          </p>
-        </FadeIn>
-
-        {/* Quick Facts Grid */}
-        <div className="mt-12">
-          <div className="flex items-center gap-3 mb-6">
-            <div className="w-1.5 h-6 rounded-full bg-gradient-to-b from-cyan-500 to-transparent" />
-            <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Quick Facts</p>
-          </div>
-          <StaggerContainer staggerDelay={0.08}>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <FadeIn delay={0.1}>
+            <dl className="grid grid-cols-2 gap-3">
               {aboutData.quickFacts.map((fact) => (
-                <StaggerItem key={fact.label}>
-                  <motion.div
-                    whileHover={{ scale: 1.08, y: -6, boxShadow: '0 12px 32px rgba(59, 130, 246, 0.2)' }}
-                    transition={{ duration: 0.3 }}
-                    className="group glass rounded-lg p-6 border border-white/12 hover:border-blue-500/50 text-center transition-all duration-300 card-shadow"
-                  >
-                    <p className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-3">
-                      {fact.label}
-                    </p>
-                    <p className="text-lg md:text-xl font-bold text-white group-hover:text-blue-300 transition-colors">
-                      {fact.value}
-                    </p>
-                  </motion.div>
-                </StaggerItem>
+                <div
+                  key={fact.label}
+                  className="rounded-xl border border-white/10 bg-white/[0.03] p-4 transition-colors hover:border-blue-500/40"
+                >
+                  <dt className="text-xs font-medium uppercase tracking-wider text-gray-500">{fact.label}</dt>
+                  <dd className="mt-1.5 font-semibold text-white">{fact.value}</dd>
+                </div>
               ))}
-            </div>
-          </StaggerContainer>
+            </dl>
+          </FadeIn>
         </div>
       </Container>
     </section>

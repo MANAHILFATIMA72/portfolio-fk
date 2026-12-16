@@ -2,65 +2,74 @@ export interface Achievement {
   id: string
   title: string
   description: string
-  category: 'academic' | 'hackathon' | 'certification' | 'competition'
+  category: 'academic' | 'hackathon' | 'certification' | 'competition' | 'leadership'
   icon: string
   date: string
-  details?: string[]
 }
 
 export const achievements: Achievement[] = [
   {
-    id: '1',
-    title: 'National Skills Competition Test (NSCT) 2026',
-    description: 'Scored 70/100 with 97.2 percentile in the National Skills Competition Test',
+    id: 'nsct',
+    title: 'NSCT 2026: 97.2 Percentile',
+    description: 'Scored 70/100 in the National Skills Competency Test.',
     category: 'academic',
     icon: '🏅',
     date: '2026',
-    details: ['Score: 70/100', 'Percentile: 97.2', 'Academic Achievement'],
   },
   {
-    id: '2',
-    title: 'Coderush\'25 Web Hackathon',
-    description: 'Participated as a team member in Coderush\'25, contributing to Typing Arena project with Google OAuth integration, backend logic, analytics dashboard and MongoDB schema design',
+    id: 'micro1',
+    title: 'Micro1 Certified',
+    description: 'Certified through Micro1’s technical assessment.',
+    category: 'certification',
+    icon: '📜',
+    date: '2026',
+  },
+  {
+    id: 'coderush',
+    title: 'CodeRush ’25 Web Hackathon',
+    description: 'Built Typing Arena with a team of 3 at ITU Lahore: Google OAuth, MongoDB schemas and the analytics dashboard backend.',
     category: 'hackathon',
-    icon: '🥇',
+    icon: '💻',
     date: '2025',
-    details: ['Typing Arena Project', 'OAuth Integration', 'Backend Development', 'Analytics Dashboard'],
   },
   {
-    id: '3',
-    title: 'Punjab Talent Hunt',
-    description: 'Participant in Punjab Talent Hunt competition showcasing technical and personal skills',
-    category: 'competition',
-    icon: '⭐',
-    date: '2021 - 2022',
-    details: ['Participant', 'Competition', 'Talent Showcase'],
+    id: 'pixters',
+    title: 'Ex-Director, Pixters',
+    description: 'Led as a director of Pixters, a university society at COMSATS Lahore.',
+    category: 'leadership',
+    icon: '🤝',
+    date: 'COMSATS',
   },
   {
-    id: '4',
-    title: 'AFAQ Encyclopedia Competition',
-    description: 'Participated in AFAQ Encyclopedia Competition demonstrating knowledge and academic excellence',
-    category: 'competition',
-    icon: '📚',
-    date: '2021 - 2022',
-    details: ['Participant', 'Academic Competition', 'Knowledge Excellence'],
-  },
-  {
-    id: '5',
-    title: 'Best Performance Recognition',
-    description: 'School-level recognition for outstanding academic and performance excellence',
-    category: 'academic',
-    icon: '🌟',
-    date: '2020 - 2021',
-    details: ['School Recognition', 'Outstanding Performance', 'Academic Excellence'],
-  },
-  {
-    id: '6',
-    title: 'CGPA: 3.66',
-    description: 'Maintained consistent academic excellence throughout engineering studies at COMSATS',
+    id: 'cgpa',
+    title: 'CGPA 3.66 / 4.00',
+    description: 'Consistent academic performance throughout the Software Engineering degree.',
     category: 'academic',
     icon: '📈',
     date: 'Current',
-    details: ['3.66 CGPA', 'Consistent Excellence', 'Top Performer'],
+  },
+  {
+    id: 'punjab-talent',
+    title: 'Punjab Talent Hunt',
+    description: 'Participant in the Punjab Talent Hunt competition.',
+    category: 'competition',
+    icon: '⭐',
+    date: '2021 – 2022',
+  },
+  {
+    id: 'afaq',
+    title: 'AFAQ Encyclopedia Competition',
+    description: 'Participant in the AFAQ Encyclopedia knowledge competition.',
+    category: 'competition',
+    icon: '📚',
+    date: '2021 – 2022',
+  },
+  {
+    id: 'best-performance',
+    title: 'Best Performance Recognition',
+    description: 'School-level recognition for outstanding academic performance.',
+    category: 'academic',
+    icon: '🌟',
+    date: '2020 – 2021',
   },
 ]

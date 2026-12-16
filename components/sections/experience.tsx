@@ -1,93 +1,74 @@
 'use client'
 
 import { Container } from '@/components/common/container'
-import { SectionHeader } from '@/components/common/section-header'
-import { FadeIn, StaggerContainer, StaggerItem } from '@/components/motion'
+import { SectionHeader, sectionClass } from '@/components/common/section-header'
+import { ArrowUpRightIcon } from '@/components/common/brand-icons'
+import { FadeIn } from '@/components/motion'
 import { experienceData } from '@/lib/data/profile'
-import { motion } from 'framer-motion'
 
 export function ExperienceSection() {
   return (
-    <section id="experience" className="relative py-16 md:py-24 overflow-hidden">
+    <section id="experience" className={sectionClass}>
       <Container>
-        <FadeIn direction="up">
-          <SectionHeader 
-            title="Experience & Education" 
-            subtitle="Timeline of professional growth"
-          />
-        </FadeIn>
+        <SectionHeader eyebrow="Experience" title="Where I’ve worked" />
 
-        <div className="mt-12">
-          {/* Timeline visualization */}
-          <div className="relative">
-            {/* Vertical line on larger screens */}
-            <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-blue-500/20 via-blue-500/10 to-transparent transform -translate-x-1/2" />
+        <div className="space-y-6">
+          {experienceData.map((job) => (
+            <FadeIn key={job.id}>
+              <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
+                <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
+                  <div>
+                    <h3 className="text-xl font-semibold text-white">{job.role}</h3>
+                    <p className="mt-1 text-gray-300">
+                      {job.company}
+                      {job.product && <span className="text-gray-500"> · {job.product}</span>}
+                    </p>
+                  </div>
+                  <p className="shrink-0 text-sm text-gray-400 md:text-right">
+                    {job.period}
+                    <br className="hidden md:block" />
+                    <span className="md:hidden"> · </span>
+                    {job.location}
+                  </p>
+                </div>
 
-            <StaggerContainer staggerDelay={0.15}>
-              {experienceData.map((entry, index) => (
-                <StaggerItem key={entry.id}>
-                  <motion.div
-                    className={`relative mb-12 md:mb-16 ${
-                      index % 2 === 0 ? 'md:ml-0 md:pr-1/2' : 'md:ml-1/2 md:pl-1/2'
-                    }`}
-                    whileHover={{ scale: 1.02 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    {/* Timeline dot */}
-                    <div className="hidden md:block absolute left-1/2 top-8 w-4 h-4 rounded-full bg-blue-500 border-4 border-black transform -translate-x-1/2 transition-transform hover:scale-125" />
+                <p className="mt-4 text-gray-400">{job.summary}</p>
 
-                    {/* Card */}
-                    <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:mr-auto' : 'md:ml-auto'}`}>
-                      <div className="glass rounded-2xl p-8 border border-white/10 hover:border-blue-500/30 transition-all duration-300 group">
-                        <div className="flex items-start justify-between mb-4">
-                          <div className="flex-1">
-                            <h3 className="text-2xl font-bold text-white group-hover:text-blue-400 transition-colors">
-                              {entry.role}
-                            </h3>
-                            <p className="text-blue-400 font-semibold mt-1">{entry.company}</p>
-                          </div>
-                          <div className="text-sm text-gray-400 whitespace-nowrap ml-4">
-                            {entry.startDate} — {entry.current ? 'Present' : entry.endDate}
-                          </div>
-                        </div>
+                <ul className="mt-4 space-y-2.5">
+                  {job.highlights.map((h) => (
+                    <li key={h} className="flex gap-3 text-sm leading-relaxed text-gray-300 md:text-base">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
 
-                        <p className="text-gray-300 leading-relaxed mb-6">
-                          {entry.description}
-                        </p>
-
-                        {/* Skills/Tags */}
-                        <div className="flex flex-wrap gap-2">
-                          {entry.tags.map((tag) => (
-                            <motion.span
-                              key={tag}
-                              whileHover={{ scale: 1.05 }}
-                              className="text-xs px-3 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300 font-medium hover:bg-blue-500/20 transition-colors cursor-default"
-                            >
-                              {tag}
-                            </motion.span>
-                          ))}
-                        </div>
-
-                        {/* Current indicator */}
-                        {entry.current && (
-                          <div className="mt-4 flex items-center gap-2 text-xs text-green-400">
-                            <span className="relative flex h-1.5 w-1.5">
-                              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400" />
-                              <span className="relative inline-flex h-full w-full rounded-full bg-green-400/50" />
-                            </span>
-                            Currently working here
-                          </div>
-                        )}
-                      </div>
-                    </div>
-
-                    {/* Mobile timeline indicator */}
-                    <div className="md:hidden absolute -left-8 top-8 w-4 h-4 rounded-full bg-blue-500 border-4 border-black" />
-                  </motion.div>
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
-          </div>
+                <div className="mt-6 flex flex-col gap-4 border-t border-white/10 pt-5 md:flex-row md:items-center md:justify-between">
+                  <div className="flex flex-wrap gap-2">
+                    {job.tech.map((t) => (
+                      <span
+                        key={t}
+                        className="rounded-full border border-blue-500/25 bg-blue-500/10 px-2.5 py-1 text-xs font-medium text-blue-300"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                  {job.link && (
+                    <a
+                      href={job.link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-blue-300 hover:text-blue-200"
+                    >
+                      {job.link.label}
+                      <ArrowUpRightIcon className="h-4 w-4" />
+                    </a>
+                  )}
+                </div>
+              </article>
+            </FadeIn>
+          ))}
         </div>
       </Container>
     </section>

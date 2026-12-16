@@ -1,165 +1,51 @@
-/**
- * Portfolio Profile Data
- * All profile information is managed here for scalability
- */
-
-import type { Profile, ExperienceEntry, Skill, Project } from '@/lib/types'
+import type { Profile, ExperienceEntry } from '@/lib/types'
 
 export const profileData: Profile = {
   name: 'Manahil Fatima',
-  title: 'Software Engineering Student & Full Stack Developer',
-  subtitle: 'Building real products that solve real problems',
-  bio: 'I build real software products that solve practical problems. Focused on creating scalable, user-centric solutions that matter. Currently learning new technologies and contributing to open source.',
+  title: 'Unity Game Developer & Full-Stack Developer',
+  bio: 'Final-year Software Engineering student at COMSATS Lahore. I build mobile games in Unity and C#, and full-stack web and mobile apps with React, Next.js, Node.js, FastAPI and Flutter.',
   email: 'manahilfatima72809@gmail.com',
   phone: '+92 325 3539735',
+  whatsapp: 'https://wa.me/923253539735',
   location: 'Lahore, Pakistan',
-  resume: '/resume/manahil-fatima-resume.pdf',
+  github: 'https://github.com/MANAHILFATIMA72',
+  linkedin: 'https://www.linkedin.com/in/manahilfatima-dev/',
+  resumes: [
+    { label: 'Full-Stack CV', url: '/resume/Manahil_Fatima_Full_Stack_CV.pdf' },
+    { label: 'Unity / Game Dev CV', url: '/resume/Manahil_Fatima_Unity_Developer_CV.pdf' },
+  ],
   social: [
-    {
-      label: 'GitHub',
-      url: 'https://github.com/MANAHILFATIMA72',
-      icon: 'github',
-    },
-    {
-      label: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/manahilfatima-dev/',
-      icon: 'linkedin',
-    },
-    {
-      label: 'Email',
-      url: 'mailto:manahilfatima72809@gmail.com',
-      icon: 'mail',
-    },
-    {
-      label: 'Resume',
-      url: '/resume/manahil-fatima-resume.pdf',
-      icon: 'download',
-    },
+    { label: 'GitHub', url: 'https://github.com/MANAHILFATIMA72', icon: 'github' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/manahilfatima-dev/', icon: 'linkedin' },
+    { label: 'Email', url: 'mailto:manahilfatima72809@gmail.com', icon: 'mail' },
+  ],
+  highlights: [
+    { value: '80', label: 'levels shipped across two studio games' },
+    { value: '3.66', label: 'CGPA at COMSATS Lahore' },
+    { value: '97.2', label: 'NSCT percentile' },
   ],
 }
 
 export const experienceData: ExperienceEntry[] = [
   {
-    id: '1',
-    role: 'Senior Product Designer',
-    company: 'Vercel',
-    description:
-      'Led design and implementation of next-generation UI components. Collaborated with product and engineering teams to deliver pixel-perfect solutions at scale.',
-    startDate: '2023-01',
-    current: true,
-    location: 'San Francisco, CA',
-    tags: ['Design Systems', 'React', 'TypeScript', 'Tailwind CSS'],
-    companyUrl: 'https://vercel.com',
-  },
-  {
-    id: '2',
-    role: 'Frontend Engineer',
-    company: 'Linear',
-    description:
-      'Developed and maintained core UI components and workflows. Focused on accessibility, performance, and delightful user interactions.',
-    startDate: '2021-06',
-    endDate: '2022-12',
-    current: false,
-    location: 'Remote',
-    tags: ['React', 'TypeScript', 'GraphQL', 'Figma'],
-    companyUrl: 'https://linear.app',
-  },
-  {
-    id: '3',
-    role: 'UI/UX Designer',
-    company: 'Stripe',
-    description:
-      'Designed and prototyped features for Stripe Dashboard. Conducted user research and usability testing to inform design decisions.',
-    startDate: '2020-03',
-    endDate: '2021-05',
-    current: false,
-    location: 'Remote',
-    tags: ['Figma', 'User Research', 'Prototyping', 'CSS'],
-    companyUrl: 'https://stripe.com',
-  },
-]
-
-export const skillsData: Skill[] = [
-  {
-    category: 'Frontend',
-    items: [
-      'React',
-      'TypeScript',
-      'Next.js',
-      'Tailwind CSS',
-      'Framer Motion',
-      'Astro',
-      'Vue.js',
+    id: 'sabasoft',
+    role: 'Junior Unity Developer',
+    company: 'SabaSoft Games Studio',
+    product: 'Casual mobile games',
+    period: 'Jul 2026 – Oct 2026',
+    location: 'Lahore',
+    summary:
+      'Built and shipped casual mobile puzzle games in Unity and C# as part of a studio team.',
+    highlights: [
+      'Built Pixel Gem Loop from scratch, now live on Google Play (published by Kunhar Games): 50 levels, core gameplay with 4 conveyors and 2 player perks.',
+      'Built the full UI flow (gameplay, win, lose, restart, shop, review and in-app purchase panels) and integrated ad SDKs and in-app purchases.',
+      'Built 30 new levels and 3 new features for an upcoming Arrow Rush update, fixed existing bugs and refreshed the UI and animations.',
+      'Integrated artist-provided shaders, animated gameplay and UI with DOTween, took part in code reviews and optimized performance for mobile.',
     ],
-  },
-  {
-    category: 'Design',
-    items: ['Figma', 'Prototyping', 'Design Systems', 'UX/UI', 'Accessibility'],
-  },
-  {
-    category: 'Tools',
-    items: [
-      'Git',
-      'GitHub',
-      'Vercel',
-      'DevTools',
-      'Webpack',
-      'Docker',
-      'Notion',
-    ],
-  },
-  {
-    category: 'Design Principles',
-    items: [
-      'Accessibility (WCAG)',
-      'Performance',
-      'User Research',
-      'Responsive Design',
-      'Mobile-First',
-    ],
-  },
-]
-
-export const featuredProjects: Project[] = [
-  {
-    id: '1',
-    title: 'Design System',
-    shortDescription: 'Comprehensive UI component library',
-    description:
-      'Built a scalable design system with 50+ components, comprehensive documentation, and interactive examples. Improved development velocity by 40% across teams.',
-    image: '/projects/design-system.jpg',
-    tags: ['Design Systems', 'React', 'TypeScript', 'Storybook'],
-    link: 'https://example.com',
-    github: 'https://github.com/example/design-system',
-    featured: true,
-    year: 2024,
-    category: 'Design System',
-  },
-  {
-    id: '2',
-    title: 'Analytics Dashboard',
-    shortDescription: 'Real-time data visualization platform',
-    description:
-      'Designed and developed a real-time analytics dashboard with interactive charts, custom visualizations, and advanced filtering. Supports 100k+ daily active users.',
-    image: '/projects/analytics.jpg',
-    tags: ['Next.js', 'TypeScript', 'Recharts', 'Tailwind CSS'],
-    link: 'https://example.com',
-    github: 'https://github.com/example/analytics',
-    featured: true,
-    year: 2024,
-    category: 'Full Stack',
-  },
-  {
-    id: '3',
-    title: 'Mobile App',
-    shortDescription: 'Native iOS and Android application',
-    description:
-      'Created a cross-platform mobile app with React Native. Focused on performance, accessibility, and seamless user experience across devices.',
-    image: '/projects/mobile.jpg',
-    tags: ['React Native', 'TypeScript', 'Firebase', 'Figma'],
-    link: 'https://example.com',
-    featured: true,
-    year: 2023,
-    category: 'Mobile',
+    tech: ['Unity', 'C#', 'DOTween', 'Ad SDKs', 'In-app purchases', 'Jira'],
+    link: {
+      label: 'Pixel Gem Loop on Google Play',
+      url: 'https://play.google.com/store/apps/details?id=com.kunhargames.pixelgemloop',
+    },
   },
 ]

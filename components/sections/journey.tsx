@@ -1,87 +1,53 @@
 'use client'
 
 import { Container } from '@/components/common/container'
-import { FadeIn, StaggerContainer, StaggerItem } from '@/components/motion'
+import { SectionHeader, sectionClass } from '@/components/common/section-header'
+import { FadeIn } from '@/components/motion'
 import { journeyMilestones } from '@/lib/data/journey'
-import { motion } from 'framer-motion'
 
 export function JourneySection() {
   return (
-    <section id="journey" className="relative py-16 md:py-24 overflow-hidden">
+    <section id="journey" className={sectionClass}>
       <Container>
-        {/* Section Header */}
-        <FadeIn direction="up">
-          <div className="space-y-3 mb-12">
-            <div className="flex items-center gap-3">
-              <div className="w-2 h-8 rounded-full bg-gradient-to-b from-cyan-500 to-blue-500" />
-              <p className="text-xs font-bold text-cyan-400 uppercase tracking-widest">Journey</p>
-            </div>
-            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">Engineering Timeline</h2>
-            <p className="text-lg md:text-xl text-gray-400 mt-4">My path from learning to building real products</p>
-          </div>
-        </FadeIn>
+        <SectionHeader
+          eyebrow="Journey"
+          title="Engineering timeline"
+          description="My path from learning the basics to shipping real products."
+        />
 
-        {/* Timeline */}
-        <div className="relative mt-12">
-          {/* Vertical Line */}
-          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500/60 via-blue-500/30 to-transparent transform -translate-x-1/2" />
+        <ol className="relative mx-auto max-w-3xl border-l border-white/10 pl-8 md:pl-10">
+          {journeyMilestones.map((m, i) => (
+            <li key={m.id} className={i === journeyMilestones.length - 1 ? '' : 'pb-8'}>
+              <FadeIn>
+                {/* Dot on the line */}
+                <span className="absolute -left-[9px] mt-5 flex h-[18px] w-[18px] items-center justify-center rounded-full border-2 border-blue-500 bg-[#0b0b14]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
+                </span>
 
-          <StaggerContainer staggerDelay={0.15}>
-            {journeyMilestones.map((milestone, index) => (
-              <StaggerItem key={milestone.id}>
-                <motion.div
-                  className={`relative mb-12 md:mb-20 ${
-                    index % 2 === 0 ? 'md:ml-0 md:mr-auto md:pr-1/2' : 'md:ml-auto md:pl-1/2'
-                  }`}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6 }}
-                  viewport={{ once: true, margin: '-100px' }}
-                >
-                  {/* Timeline Dot */}
-                  <div className="hidden md:block absolute left-1/2 top-10 w-6 h-6 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 border-4 border-black transform -translate-x-1/2 ring-4 ring-blue-500/30 shadow-lg shadow-blue-500/40" />
-
-                  {/* Card */}
-                  <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:mr-auto' : 'md:ml-auto'}`}>
-                    <motion.div
-                      whileHover={{ scale: 1.04, y: -6, boxShadow: '0 16px 40px rgba(59, 130, 246, 0.2)' }}
-                      transition={{ duration: 0.3 }}
-                      className="group glass rounded-2xl p-8 border border-white/12 hover:border-blue-500/50 transition-all duration-300 card-shadow"
-                    >
-                      <div className="flex items-start gap-4">
-                        <div className="text-4xl flex-shrink-0">{milestone.icon}</div>
-                        <div className="flex-1 space-y-3">
-                          <div className="flex items-baseline gap-3 flex-wrap">
-                            <p className="text-sm font-semibold text-blue-400">{milestone.year}</p>
-                            <h3 className="text-xl font-bold text-white group-hover:text-blue-300 transition-colors">
-                              {milestone.title}
-                            </h3>
-                          </div>
-                          <p className="text-gray-400 leading-relaxed">
-                            {milestone.description}
-                          </p>
-                          <div className="flex flex-wrap gap-2 pt-2">
-                            {milestone.tags.map((tag) => (
-                              <span
-                                key={tag}
-                                className="text-xs px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-300"
-                              >
-                                {tag}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    </motion.div>
+                <div className="rounded-xl border border-white/10 bg-white/[0.03] p-5 transition-colors hover:border-blue-500/40">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className="text-lg" aria-hidden="true">
+                      {m.icon}
+                    </span>
+                    <span className="text-sm font-semibold text-blue-400">{m.year}</span>
                   </div>
-
-                  {/* Mobile Timeline Indicator */}
-                  <div className="md:hidden absolute -left-6 top-8 w-4 h-4 rounded-full bg-blue-500 border-4 border-black" />
-                </motion.div>
-              </StaggerItem>
-            ))}
-          </StaggerContainer>
-        </div>
+                  <h3 className="mt-2 text-lg font-semibold text-white">{m.title}</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-gray-400 md:text-base">{m.description}</p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {m.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 text-xs text-gray-300"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </FadeIn>
+            </li>
+          ))}
+        </ol>
       </Container>
     </section>
   )

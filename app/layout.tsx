@@ -10,30 +10,23 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Premium Portfolio',
-  description: 'A world-class personal portfolio built with Next.js, React, and Tailwind CSS',
-  generator: 'v0.app',
-  keywords: ['portfolio', 'frontend', 'designer', 'developer'],
+  title: 'Manahil Fatima | Unity Game Developer & Full-Stack Developer',
+  description:
+    'Portfolio of Manahil Fatima: Unity/C# game developer (Pixel Gem Loop, live on Google Play) and full-stack developer (React, Next.js, Node.js, FastAPI, Flutter). Software Engineering @ COMSATS Lahore.',
+  keywords: ['Manahil Fatima', 'Unity developer', 'game developer', 'full-stack developer', 'Flutter', 'Lahore', 'portfolio'],
   openGraph: {
-    title: 'Premium Portfolio',
-    description: 'A world-class personal portfolio',
-    url: 'https://portfolio.example.com',
+    title: 'Manahil Fatima | Unity Game Developer & Full-Stack Developer',
+    description: 'Games, web platforms and mobile apps by Manahil Fatima.',
     type: 'website',
   },
   icons: {
-    icon: [
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
   },
 }
 
 export const viewport: Viewport = {
   colorScheme: 'dark',
-  themeColor: '#0a0a0a',
+  themeColor: '#0b0b14',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
