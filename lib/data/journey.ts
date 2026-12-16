@@ -52,7 +52,7 @@ export const journeyMilestones: JourneyMilestone[] = [
     id: '6',
     year: '2026',
     title: 'Game Development with Unity',
-    description: 'Started building games in Unity and C#: Forest Relic Hunt (3D, shipped as an Android APK), Asteroid Avoider and an FPS survival game.',
+    description: 'Started building games in Unity and C#: Forest Relic Hunt (a 3D adventure game for my semester final lab project), Asteroid Avoider and an FPS survival game.',
     icon: '🎮',
     tags: ['Game Dev', 'Unity', 'C#'],
   },

@@ -1,0 +1,42 @@
+/* ---------- Light theme design system ---------- */
+.card {
+  @apply rounded-2xl border border-slate-200/80 bg-white;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -14px rgba(15, 23, 42, 0.12);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card-hover:hover {
+  @apply border-indigo-200;
+  transform: translateY(-2px);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 18px 40px -18px rgba(79, 70, 229, 0.28);
+}
+
+.text-gradient {
+  background: linear-gradient(100deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-solid {
+  @apply inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition;
+  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.6);
+}
+.btn-solid:hover {
+  @apply bg-indigo-700;
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition;
+}
+.btn-outline:hover {
+  @apply border-indigo-300 text-indigo-700;
+}
+
+.chip {
+  @apply rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-medium text-indigo-700;
+}
+
+.chip-muted {
+  @apply rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-600;
+}

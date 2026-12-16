@@ -31,34 +31,31 @@ export function FeaturedProjectsSection() {
           eyebrow="Projects"
           title="Things I’ve built"
           description="Games, web platforms and mobile apps, from studio releases to my final year project."
-          className="mb-8 md:mb-8"
+          className="mb-6"
         />
 
-        <div>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
-            {filters.map((f) => {
-              const count = f.id === 'all' ? projects.length : projects.filter((p) => p.category === f.id).length
-              return (
-                <button
-                  key={f.id}
-                  role="tab"
-                  aria-selected={filter === f.id}
-                  onClick={() => setFilter(f.id)}
-                  className={cn(
-                    'rounded-full border px-4 py-1.5 text-sm font-medium transition-colors',
-                    filter === f.id
-                      ? 'border-white bg-white text-black'
-                      : 'border-white/15 text-gray-300 hover:border-white/40 hover:text-white'
-                  )}
-                >
-                  {f.label} <span className="text-gray-500">{count}</span>
-                </button>
-              )
-            })}
-          </div>
+        <div className="inline-flex flex-wrap gap-1 rounded-xl border border-slate-200 bg-white p-1 shadow-sm" role="tablist" aria-label="Filter projects">
+          {filters.map((f) => {
+            const count = f.id === 'all' ? projects.length : projects.filter((p) => p.category === f.id).length
+            const active = filter === f.id
+            return (
+              <button
+                key={f.id}
+                role="tab"
+                aria-selected={active}
+                onClick={() => setFilter(f.id)}
+                className={cn(
+                  'rounded-lg px-3 py-1.5 text-[13px] font-semibold transition-colors sm:px-4 sm:text-sm',
+                  active ? 'bg-indigo-600 text-white shadow' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                )}
+              >
+                {f.label} <span className={active ? 'text-indigo-200' : 'text-slate-400'}>{count}</span>
+              </button>
+            )
+          })}
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {visible.map((project) => (
               <ProjectCard key={project.id} project={project} />
@@ -66,13 +63,8 @@ export function FeaturedProjectsSection() {
           </AnimatePresence>
         </div>
 
-        <div className="mt-10 text-center">
-          <a
-            href={profileData.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white/40 hover:bg-white/10"
-          >
+        <div className="mt-8 text-center">
+          <a href={profileData.github} target="_blank" rel="noopener noreferrer" className="btn-outline">
             <GithubIcon className="h-4 w-4" />
             More on GitHub
           </a>
