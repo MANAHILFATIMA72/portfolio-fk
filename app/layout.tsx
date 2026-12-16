@@ -10,6 +10,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://manahilfatima-portfolio.vercel.app'),
   title: 'Manahil Fatima | Unity Game Developer & Full-Stack Developer',
   description:
     'Portfolio of Manahil Fatima: Unity/C# game developer (Pixel Gem Loop, live on Google Play) and full-stack developer (React, Next.js, Node.js, FastAPI, Flutter). Software Engineering @ COMSATS Lahore.',
@@ -18,6 +19,8 @@ export const metadata: Metadata = {
     title: 'Manahil Fatima | Unity Game Developer & Full-Stack Developer',
     description: 'Games, web platforms and mobile apps by Manahil Fatima.',
     type: 'website',
+    url: '/',
+    siteName: 'Manahil Fatima',
   },
   icons: {
     icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
