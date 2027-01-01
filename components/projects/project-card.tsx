@@ -1,6 +1,7 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { useEffect, useRef } from 'react'
+import { motion, useInView } from 'framer-motion'
 import { ArrowUpRightIcon, GithubIcon } from '@/components/common/brand-icons'
 import type { Project } from '@/lib/types'
 
@@ -14,6 +15,21 @@ const coverGradient: Record<Project['category'], string> = {
   game: 'from-violet-200 via-fuchsia-100 to-pink-100',
   web: 'from-indigo-200 via-sky-100 to-cyan-100',
   mobile: 'from-emerald-200 via-teal-100 to-cyan-100',
+}
+
+/** Downloads and plays the demo only while the card is on screen. */
+function VideoCover({ src, label }: { src: string; label: string }) {
+  const ref = useRef<HTMLVideoElement>(null)
+  const inView = useInView(ref, { amount: 0.3 })
+
+  useEffect(() => {
+    const video = ref.current
+    if (!video) return
+    if (inView) video.play().catch(() => {})
+    else video.pause()
+  }, [inView])
+
+  return <video ref={ref} src={src} aria-label={label} className="h-full w-full object-cover object-top" muted loop playsInline preload="none" />
 }
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -31,10 +47,10 @@ export function ProjectCard({ project }: { project: Project }) {
       {/* Cover */}
       <div className={`relative aspect-[16/9] overflow-hidden bg-gradient-to-br ${coverGradient[project.category]}`}>
         {media?.video ? (
-          <video src={media.video} className="h-full w-full object-cover" muted loop playsInline autoPlay preload="metadata" />
+          <VideoCover src={media.video} label={`${project.title} demo`} />
         ) : media?.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={media.image} alt={`${project.title} screenshot`} className="h-full w-full object-cover" loading="lazy" />
+          <img src={media.image} alt={`${project.title} screenshot`} className="h-full w-full object-cover object-top" loading="lazy" />
         ) : (
           <div className="flex h-full items-center justify-center">
             <span className="flex h-20 w-20 items-center justify-center rounded-2xl bg-white/70 text-5xl shadow-lg backdrop-blur transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" aria-hidden="true">

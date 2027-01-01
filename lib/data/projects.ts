@@ -10,7 +10,7 @@ export const projects: Project[] = [
   {
     id: 'pixel-gem-loop',
     title: 'Pixel Gem Loop',
-    tagline: 'Pixel-art gem-sorting puzzle game, live on Google Play',
+    tagline: 'Pixel-art gem-sorting puzzle game, live on Google Play with 500+ downloads',
     category: 'game',
     role: 'Unity Developer · SabaSoft Games Studio',
     year: '2026',
@@ -24,6 +24,7 @@ export const projects: Project[] = [
     links: {
       playStore: 'https://play.google.com/store/apps/details?id=com.kunhargames.pixelgemloop',
     },
+    media: { image: '/media/images/pixel-gem-loop.jpg' },
   },
   {
     id: 'ak-khaddar',
@@ -35,9 +36,9 @@ export const projects: Project[] = [
     shipped: true,
     highlights: [
       'Storefront for handwoven Kamalia khaddar: pret, shaadi wear, unstitched fabric and winter shawls.',
-      'Shopping bag, search, wishlist, FAQ, newsletter sign-up and cash-on-delivery messaging, responsive on mobile.',
+      'Shopping bag, checkout, search and wishlist, plus an admin panel for products, categories, orders and photo uploads, stored in Supabase.',
     ],
-    tech: ['React', 'Vercel'],
+    tech: ['React', 'Vite', 'Supabase', 'Vercel'],
     links: {
       live: 'https://ak-five-henna.vercel.app',
     },
@@ -56,6 +57,7 @@ export const projects: Project[] = [
     ],
     tech: ['Unity', 'C#', 'NavMesh', 'Mixamo', 'Android'],
     links: {},
+    media: { image: '/media/images/forest-relic-hunt.jpg' },
   },
   {
     id: 'locktalk',
@@ -72,21 +74,23 @@ export const projects: Project[] = [
     links: {
       live: 'https://v0-frontendlocktalk-rho.vercel.app/',
     },
+    media: { image: '/media/images/locktalk.jpg' },
   },
   {
     id: 'unimatch',
     title: 'UniMatch',
     tagline: 'Personalized university ranking system (Final Year Project)',
     category: 'web',
-    role: 'Backend Developer · FYP',
+    role: 'Backend Developer · FYP, team of 3',
     year: '2026',
     icon: '🎓',
     highlights: [
-      'FastAPI and Supabase backend for a cross-platform app that ranks universities by each student’s profile and preferences.',
-      'Researched university datasets and designed a custom weighted scoring formula for personalized rankings.',
+      'FastAPI and Supabase backend for a web and mobile app that adds a personalized layer to the QS, THE and ARWU rankings, with 3,288 universities matched across them.',
+      'Researched the datasets and designed the custom weighted scoring formula; dashboards serve students, researchers, administrators and policymakers.',
     ],
     tech: ['Python', 'FastAPI', 'Supabase', 'React', 'React Native'],
     links: {},
+    media: { image: '/media/images/unimatch.jpg' },
   },
   {
     id: 'jobsphere',
@@ -114,7 +118,9 @@ export const projects: Project[] = [
       'End-to-end media upload with Firebase and Cloudflare R2, backed by a Node.js API on Render.',
     ],
     tech: ['Flutter', 'Node.js', 'Firebase', 'Cloudflare R2', 'Render'],
-    links: {},
+    links: {
+      github: 'https://github.com/MANAHILFATIMA72/memeiq',
+    },
   },
   {
     id: 'charcoal',
@@ -129,7 +135,7 @@ export const projects: Project[] = [
     ],
     tech: ['Node.js', 'Express.js', 'MongoDB', 'EJS'],
     links: {},
-    media: { video: '/media/videos/Charcoal video.mp4' },
+    media: { video: '/media/videos/charcoal-demo.mp4' },
   },
   {
     id: 'typing-arena',
